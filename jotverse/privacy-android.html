@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策（Android）— 隨時記 Jotverse</title>
+<meta name="description" content="隨時記（Jotverse）Android 版的隱私權政策：沒有伺服器、不蒐集個人資料，筆記只存在你的裝置與你自己的 Google Drive，語音轉文字在裝置上完成。">
+<meta name="theme-color" content="#4F5BD5">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="doc">
+<div class="wrap">
+
+<a class="back" href="index.html">← 回 App 介紹</a> · <a class="back" href="en/privacy-android.html" lang="en">English</a> · <a class="back" href="privacy.html">iPhone、iPad、Mac 版</a>
+
+<header>
+  <h1>隱私權政策</h1>
+  <div class="sub">隨時記（Jotverse）· Android 手機與平板 · 最後更新：2026 年 12 月 8 日</div>
+</header>
+
+<p>感謝你使用「隨時記」（Jotverse，以下稱「本 App」）。本 App 由 Shuo-Chi Li（以下稱「我們」）開發與發行。本文件說明本 App 如何處理你的資料。</p>
+
+<div class="box">
+  <p class="key">簡短版本：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。你的筆記只存在你的裝置；如果你開啟 Google Drive 同步，筆記會存到<strong>你自己的 Google Drive</strong> 中本 App 專用的隱藏資料夾，由你的裝置直接傳送，不經過我們，我們也無法讀取。語音轉文字在你的裝置上完成，錄音不會上傳給我們或任何語音服務。</p>
+</div>
+
+<h2>1. 我們不蒐集的資料</h2>
+<p>我們<strong>沒有</strong>下列任何一項：</p>
+<ul>
+  <li>自建的伺服器、會員資料庫或帳號系統</li>
+  <li>廣告、使用分析、當機回報或任何追蹤工具</li>
+  <li>蒐集你的姓名、電子郵件、電話、位置或任何聯絡資訊的機制</li>
+</ul>
+<p>因此我們<strong>無法</strong>看到你的筆記本、圖片、手寫筆跡、錄音或逐字稿，也無法看到你的 Google Drive。</p>
+
+<h2>2. 儲存在你裝置上的資料</h2>
+<table>
+  <tr><th>資料</th><th>存放位置</th><th>是否離開裝置</th></tr>
+  <tr><td>筆記本（標題、資料夾、標籤、畫布上的文字、便利貼、形狀、連線、圖片、連結卡片與預覽圖、手寫筆跡、縮圖）</td><td>App 私有的資料庫與檔案；刪除的筆記本先移到「最近刪除」，7 天後永久刪除</td><td>只在你開啟 Google Drive 同步時（見第 3 節）</td></tr>
+  <tr><td>語音卡片的錄音檔與逐字稿</td><td>App 私有的資料庫與檔案</td><td>只在你開啟 Google Drive 同步時（見第 3 節）</td></tr>
+  <tr><td>App 設定（排序、繪圖工具、轉錄語言、匯入時自動轉文字、是否已連接 Google Drive）</td><td>App 私有的偏好設定</td><td>否</td></tr>
+  <tr><td>同步紀錄（上次同步時間、雲端檔案的版本號與內容副本，用來判斷哪些需要更新）</td><td>App 私有空間</td><td>否；中斷 Google Drive 連接時刪除</td></tr>
+  <tr><td>Jotverse Pro 的購買狀態（方案、到期日；不含付款或個人資料）、已使用的免費轉錄次數</td><td>App 私有空間，經 <strong>Android Keystore</strong> 加密</td><td>否</td></tr>
+</table>
+<p>上述資料<strong>不會</strong>包含在 Android 的雲端備份中（同步由 Google Drive 負責，舊備份還原回來會和同步互相覆蓋）；換手機時使用系統的「裝置對裝置轉移」會一併帶過去。解除安裝本 App 時，Android 會一併刪除上述所有本機資料。</p>
+
+<h2>3. Google Drive 同步（選用）</h2>
+<ul>
+  <li><strong>完全選用</strong>：在「設定 → Google Drive 同步」按「連接 Google 帳號」才會開始。不連接也能正常使用所有功能，資料只存在這台裝置。</li>
+  <li><strong>存在你自己的 Google Drive</strong>：筆記本、資料夾、標籤、圖片、手寫筆跡、縮圖、錄音與逐字稿，會存到你的 Google Drive 中本 App 專用的隱藏資料夾（App 資料夾，<code>appDataFolder</code>），在你登入同一個 Google 帳號的 Android 手機與平板之間同步。資料只在你的裝置與你的 Google Drive 之間傳輸，<strong>不經過我們，我們也無法讀取</strong>。</li>
+  <li><strong>最小權限</strong>：本 App 只要求 <code>drive.appdata</code> 範圍，<strong>只能存取本 App 自己的隱藏資料夾</strong>，無法看到、讀取或修改你 Google Drive 中的任何其他檔案。這個資料夾在 Google Drive 的檔案清單中看不到，會佔用你的 Google 帳號儲存空間。</li>
+  <li><strong>授權方式</strong>：透過 Google 的官方授權畫面，你的帳號密碼由 Google 處理，本 App 不會取得。授權由 Google Play 服務管理，本 App 不保存更新權杖，也不讀取你的姓名或電子郵件。</li>
+  <li><strong>傳輸加密</strong>：所有連線一律使用 HTTPS。</li>
+  <li><strong>何時同步</strong>：連接時、App 開著時約每分鐘、你修改後約 30 秒，以及在背景約每 6 小時，只在有網路時進行。</li>
+  <li><strong>中斷連接</strong>：在「設定」按「中斷連接」即停止同步，並刪除裝置上的同步紀錄，本機的筆記不受影響。已存在 Google Drive 的資料可以在 Google Drive 網頁版的「設定 → 管理應用程式」中，對「隨時記」選擇「刪除隱藏的應用程式資料」；你也可以在 Google 帳號的「第三方應用程式與服務」移除本 App 的存取權。</li>
+  <li><strong>不與 iPhone、iPad 互通</strong>：iOS 版使用 iCloud，兩者的資料不互通；跨平台請使用匯出（第 5 節）。</li>
+</ul>
+<p>Google Drive 上的資料由 Google 依其<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">隱私權政策</a>處理。</p>
+
+<h3>Google 使用者資料</h3>
+<p>本 App 對從 Google API 取得之資訊的使用與傳輸，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>，包括其中的「有限使用（Limited Use）」規定：Google Drive 的存取權僅用於在你的裝置之間同步你自己的筆記（上傳、列出、下載與刪除本 App 隱藏資料夾中的檔案），不用於其他任何目的，不會轉移給任何人，也不會被我們或任何第三方讀取。</p>
+
+<h2>4. 錄音與語音轉文字</h2>
+<ul>
+  <li>本 App <strong>不會錄音，也不使用麥克風</strong>。錄音來自你自己的「隨手錄」App：透過分享選單、在畫布上叫起隨手錄，或用本 App 開啟音訊檔匯入。</li>
+  <li>語音轉文字使用 Android 的<strong>裝置上語音辨識</strong>（Android 13 以上、且裝置提供離線辨識時才會出現），完全在你的裝置上執行，錄音與逐字稿不會傳送給我們或任何伺服器。第一次轉錄某個語言時，系統可能會從 Google 下載該語言的語音模型。</li>
+  <li>轉錄期間會顯示進度通知（Android 13 以上會詢問通知權限；拒絕不影響轉錄）。</li>
+</ul>
+
+<h2>5. 圖片、連結與匯出</h2>
+<ul>
+  <li><strong>圖片</strong>：只讀取你在系統的相片挑選器或檔案選擇器中選取的圖片，並把內容存進筆記本。本 App 不需要相簿或儲存空間權限。</li>
+  <li><strong>連結卡片</strong>：你加入網址時，本 App 會連到<strong>該網站</strong>取得標題與預覽圖（和用瀏覽器開啟網頁一樣，該網站會收到這次連線）。我們不會收到你加入的網址。點選連結時以瀏覽器開啟。</li>
+  <li><strong>匯出與分享</strong>：匯出 PNG、PDF 或分享逐字稿時，透過系統的分享選單，由你決定存放位置或分享對象。</li>
+</ul>
+
+<h2>6. App 內購買（Jotverse Pro）</h2>
+<ul>
+  <li><strong>付款由 Google 處理</strong>：購買 Jotverse Pro（月訂閱、年訂閱或一次買斷）時，付款完全在 Google Play 進行。我們<strong>不會</strong>取得你的姓名、Google 帳號、信用卡或任何付款資料。</li>
+  <li><strong>購買狀態只在裝置上驗證</strong>：本 App 使用 Google Play 結帳程式庫，在你的裝置上向 Google Play 查詢購買紀錄，判斷是否開啟 Pro 功能。購買紀錄<strong>不會傳送給我們</strong>，我們也沒有伺服器可以接收。</li>
+  <li><strong>離線使用</strong>：最近一次確認的購買狀態（方案與到期日）加密存放在 App 私有空間，讓你在沒有網路時仍可使用 Pro；連上網路後以 Google Play 的紀錄為準。</li>
+  <li>訂閱、買斷、取消與退款由 Google 依其條款處理。方案說明見<a href="terms-android.html">使用條款</a>。Google Drive 同步是免費功能，不需要 Pro。</li>
+</ul>
+
+<h2>7. 權限與網路</h2>
+<ul>
+  <li><strong>網路</strong>（<code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>）：只用於 Google Drive 同步、Google Play 購買、取得連結卡片的預覽，以及判斷是否有網路再同步。</li>
+  <li><strong>通知</strong>（<code>POST_NOTIFICATIONS</code>，Android 13 以上）：顯示語音轉文字的進度。</li>
+  <li><strong>前景服務</strong>（<code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_MEDIA_PROCESSING</code>、<code>FOREGROUND_SERVICE_DATA_SYNC</code>）：讓語音轉文字在你切到其他 App 時繼續進行，期間通知列顯示進度並可取消。</li>
+  <li><strong>喚醒鎖定、開機完成</strong>（<code>WAKE_LOCK</code>、<code>RECEIVE_BOOT_COMPLETED</code>）：由系統元件 WorkManager 使用，讓同步與轉錄不被休眠中斷、在重新開機後繼續。</li>
+  <li><strong>Google Play 結帳</strong>（<code>com.android.vending.BILLING</code>）：App 內購買。</li>
+  <li>本 App <strong>不使用</strong>麥克風、相機、位置、聯絡人、相簿或儲存空間權限，也不使用廣告 ID。</li>
+  <li>本 App 使用 <strong>Google Play 服務</strong>的授權元件取得 Google Drive 的存取權，並使用 <strong>Google Play 結帳程式庫</strong>處理購買；沒有內建任何廣告、分析或當機回報 SDK。</li>
+</ul>
+
+<h2>8. 兒童隱私</h2>
+<p>本 App 為一般用途的筆記工具，並非以兒童為對象。我們不向任何人蒐集個人資料，包含兒童。</p>
+
+<h2>9. 你的權利</h2>
+<p>由於我們不持有你的任何資料，你的資料完全由你掌控：可隨時在 App 內刪除筆記本與錄音、中斷 Google Drive 連接，或刪除 App 清除所有本機資料；Google Drive 上的資料可依第 3 節的方式刪除。</p>
+
+<h2>10. 本政策的變更</h2>
+<p>若本 App 新增任何涉及資料處理的功能，我們會更新本頁並修改上方的「最後更新」日期，重大變更會在 Google Play 的版本說明中一併告知。</p>
+
+<h2>11. 聯絡我們</h2>
+<p>對本隱私權政策有任何疑問，歡迎來信：<a href="mailto:socky.lee@gmail.com">socky.lee@gmail.com</a></p>
+
+<footer>
+  <a href="index.html">首頁</a> · <a href="support-android.html">支援</a> · <a href="terms-android.html">使用條款</a> · © 2026 Shuo-Chi Li
+</footer>
+
+</div>
+</body>
+</html>
