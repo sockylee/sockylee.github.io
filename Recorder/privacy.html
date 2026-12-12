@@ -54,7 +54,7 @@
   <img src="icon.png" alt="">
   <div>
     <h1>隱私權政策</h1>
-    <div class="sub">隨手錄 · iOS 版 · 最後更新：2026 年 10 月 22 日</div>
+    <div class="sub">隨手錄 · iOS 版 · 最後更新：2026 年 12 月 12 日</div>
   </div>
 </header>
 
@@ -83,7 +83,9 @@
   <tr><td>雲端檔案清單暫存（各雲端備份資料夾中音訊檔的檔名、大小、修改時間）</td><td>App 私有的 Application Support 資料夾（<code>CloudListCache.json</code>）</td><td>否（取消連接該雲端時刪除）</td></tr>
   <tr><td>App 設定（自動備份、僅 Wi-Fi 上傳、是否看過導覽）</td><td>iOS <code>UserDefaults</code></td><td>否</td></tr>
   <tr><td>隨手錄 Pro 的購買狀態（方案、到期日；離線時使用）</td><td>iOS <strong>鑰匙圈（Keychain）</strong></td><td>否</td></tr>
-  <tr><td>雲端帳號憑證</td><td>Dropbox、Google 與 OneDrive 的授權權杖由各自的登入元件或本 App 存放在 iOS <strong>鑰匙圈（Keychain）</strong>；Synology 的<strong>密碼</strong>存放在 Keychain，<strong>帳號與 QuickConnect ID</strong> 存放在 App 的本機設定（<code>UserDefaults</code>）</td><td>否（僅在向該雲端服務驗證身分時使用）</td></tr>
+  <tr><td>小工具與 Apple Watch 顯示用的資料：錄音狀態、Pro 狀態、最近錄音的名稱與長度</td><td>隨手錄與它的小工具、Apple Watch App 在這台裝置上共用的 App Group 資料夾</td><td>否</td></tr>
+<tr><td>與「隨時記」（Jotverse）交接的錄音：隨時記請隨手錄錄音，或你選擇「分享到 Jotverse」時，錄音檔與它的名稱、長度、錄音時間</td><td>隨手錄、隨時記、貼心待辦（同一位開發者的 App）在這台裝置上共用的 App Group 資料夾；隨時記讀取後即刪除，沒被讀取的檔案 7 天後由隨手錄清除</td><td>否</td></tr>
+<tr><td>雲端帳號憑證</td><td>Dropbox、Google 與 OneDrive 的授權權杖由各自的登入元件或本 App 存放在 iOS <strong>鑰匙圈（Keychain）</strong>；Synology 的<strong>密碼</strong>存放在 Keychain，<strong>帳號與 QuickConnect ID</strong> 存放在 App 的本機設定（<code>UserDefaults</code>）</td><td>否（僅在向該雲端服務驗證身分時使用）</td></tr>
 </table>
 <p>錄音存放在 App 的「文件」資料夾，會依你的 iPhone 設定包含在 <strong>iCloud 備份或電腦備份</strong>中（由 Apple 處理，與本 App 的雲端備份功能無關）。</p>
 <p>刪除本 App 時，iOS 會一併刪除上述本機資料。Keychain 中的雲端登入憑證在某些情況下可能於重新安裝後仍存在；若要完全清除，請先在 App 內「取消連接」各雲端再刪除 App。</p>
@@ -113,7 +115,8 @@
   <li><strong>付款由 Apple 處理</strong>：購買「隨手錄 Pro」（月訂閱、年訂閱或一次買斷）時，付款完全在 App Store 進行。我們<strong>不會</strong>取得你的姓名、Apple 帳號、信用卡或任何付款資料。</li>
   <li><strong>購買狀態只在裝置上驗證</strong>：本 App 使用 Apple 的 StoreKit，在你的裝置上檢查 Apple 簽署的購買紀錄，判斷是否開啟 Pro 功能。購買紀錄<strong>不會傳送給我們</strong>，我們也沒有伺服器可以接收。</li>
   <li><strong>離線使用</strong>：最近一次確認的購買狀態（方案與到期日，不含任何付款或個人資料）存放在裝置的鑰匙圈，讓你在沒有網路時仍可使用 Pro；連上網路後會以 App Store 的紀錄為準。</li>
-  <li>訂閱、取消、退款與家人共享由 Apple 依其條款與<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">隱私權政策</a>處理。方案與續訂說明見<a href="terms.html">使用條款</a>。</li>
+  <li><strong>三 App 套裝</strong>：套裝在隨手錄、隨時記、貼心待辦任一個 App 購買，三個 App 都會解鎖。為此，購買的 App 會把套裝的購買紀錄（商品、購買與到期時間、Apple 簽署的交易資料）寫到你的 iCloud 鍵值儲存與這台裝置的 App Group，另外兩個 App 在裝置上驗證 Apple 的簽章後解鎖。三個 App 也會在同樣的位置記下各自目前的付費項目（方案、到期日、是否續訂），只用來提醒你取消重複的訂閱。這些資料只在你的裝置與 iCloud 帳號中，<strong>不會傳送給我們</strong>。</li>
+<li>訂閱、取消、退款與家人共享由 Apple 依其條款與<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">隱私權政策</a>處理。方案與續訂說明見<a href="terms.html">使用條款</a>。</li>
 </ul>
 
 <h2>5. 權限用途</h2>

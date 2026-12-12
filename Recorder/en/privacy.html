@@ -55,7 +55,7 @@
   <img src="../icon.png" alt="">
   <div>
     <h1>Privacy Policy</h1>
-    <div class="sub">Quick Recorder · iOS · Last updated: October 26, 2026</div>
+    <div class="sub">Quick Recorder · iOS · Last updated: December 12, 2026</div>
   </div>
 </header>
 
@@ -84,6 +84,8 @@
   <tr><td>Cloud file list cache (names, sizes and modification times of audio files in each backup folder)</td><td>The App’s Application Support folder (<code>CloudListCache.json</code>)</td><td>No (deleted when you disconnect that cloud)</td></tr>
   <tr><td>Settings (auto backup, Wi-Fi-only upload, tour seen)</td><td>iOS <code>UserDefaults</code></td><td>No</td></tr>
   <tr><td>Quick Recorder Pro purchase status (plan and expiry date, used offline)</td><td>iOS <strong>Keychain</strong></td><td>No</td></tr>
+  <tr><td>Data shown by the widgets and the Apple Watch app: recording status, Pro status, names and lengths of recent recordings</td><td>An App Group folder shared on this device by the App, its widgets and its Apple Watch app</td><td>No</td></tr>
+  <tr><td>Recordings handed over to Jotverse: when Jotverse asks the App to record, or you choose Share to Jotverse, the audio file with its name, length and recording time</td><td>An App Group folder shared on this device by Quick Recorder, Jotverse and StickyTask (apps by the same developer); Jotverse deletes it after reading it, and the App removes unread files after 7 days</td><td>No</td></tr>
   <tr><td>Cloud credentials</td><td>Dropbox, Google and OneDrive tokens are stored in the iOS <strong>Keychain</strong> by their sign-in components or the App; the Synology <strong>password</strong> is stored in the Keychain and the <strong>account and QuickConnect ID</strong> in the App’s local settings (<code>UserDefaults</code>)</td><td>No (used only to authenticate with that cloud)</td></tr>
 </table>
 <p>Recordings in the Documents folder are included in your <strong>iCloud or computer backup</strong> according to your iPhone settings (handled by Apple, unrelated to the App’s cloud backup).</p>
@@ -114,6 +116,7 @@
   <li><strong>Payment is handled by Apple</strong>: when you buy Quick Recorder Pro (monthly, yearly or lifetime), payment takes place entirely in the App Store. We <strong>never</strong> receive your name, Apple Account, card or any payment details.</li>
   <li><strong>Purchases are verified on your device</strong>: the App uses Apple’s StoreKit to check Apple-signed purchase records on your device to decide whether Pro is on. Purchase records are <strong>not sent to us</strong>, and we have no server to receive them.</li>
   <li><strong>Offline use</strong>: the last confirmed purchase status (plan and expiry date, with no payment or personal data) is kept in the device Keychain so Pro works offline; the App Store record takes precedence once you’re online.</li>
+  <li><strong>Three-app Bundle</strong>: a Bundle bought in any of Quick Recorder, Jotverse or StickyTask unlocks all three. To do this, the app where it was bought writes the Bundle purchase record (product, purchase and expiry dates, and Apple’s signed transaction) to your iCloud key-value storage and to an App Group on this device; the other two apps verify Apple’s signature on the device before unlocking. Each of the three apps also records its current paid plan (plan, expiry date, whether it renews) in the same places, only to remind you to cancel a duplicate subscription. This data stays on your devices and in your iCloud account and is <strong>never sent to us</strong>.</li>
   <li>Subscriptions, cancellation, refunds and Family Sharing are handled by Apple under its terms and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">privacy policy</a>. See the <a href="terms.html">Terms of Use</a> for plans and renewal.</li>
 </ul>
 
