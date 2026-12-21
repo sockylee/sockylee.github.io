@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 — 貼心待辦 / Privacy Policy — StickyTask</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="top"><img src="icon.png" alt=""><div><h1>隱私權政策 Privacy Policy</h1></div></header>
+<nav class="langs"><a href="#zh">繁體中文</a><a href="#en">English</a></nav>
+
+<section class="lang" id="zh">
+<p class="sub">貼心待辦（StickyTask）· Android 手機、平板與 Wear OS 手錶 · 最後更新：2026 年 12 月 21 日</p>
+<p>感謝你使用「貼心待辦」（StickyTask，以下稱「本 App」）。本 App 由 Shuo-Chi Li（以下稱「我們」）開發與發行。本文件說明本 App 如何處理你的資料。</p>
+<div class="tldr"><strong>簡短版本</strong>：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。你的待辦與便利貼只存在你的裝置；如果你開啟 Google Drive 同步，資料會存到<strong>你自己的 Google Drive</strong> 中本 App 專用的隱藏資料夾，由你的裝置直接傳送，不經過我們，我們也無法讀取。</div>
+<h2>1. 我們不蒐集的資料</h2>
+<p>我們<strong>沒有</strong>下列任何一項：</p>
+<ul>
+<li>自建的伺服器、會員資料庫或帳號系統</li>
+<li>廣告、使用分析、當機回報或任何追蹤工具</li>
+<li>蒐集你的姓名、電子郵件、電話、位置或任何聯絡資訊的機制</li>
+</ul>
+<p>因此我們<strong>無法</strong>看到你的待辦、便利貼、清單或標籤，也無法看到你的 Google Drive。</p>
+<h2>2. 儲存在你裝置上的資料</h2>
+<table>
+<tr><th>資料</th><th>存放位置</th><th>是否離開裝置</th></tr>
+<tr><td>待辦與便利貼（標題、備註、日期與時間、提醒、重複規則、優先級、旗標、子任務、完成狀態）、清單、標籤</td><td>App 私有的資料庫；刪除的項目先移到「最近刪除」，30 天後永久刪除</td><td>只在你開啟 Google Drive 同步時（見第 3 節）</td></tr>
+<tr><td>主題選擇</td><td>App 私有的偏好設定（DataStore）</td><td>只在你開啟 Google Drive 同步時（見第 3 節）</td></tr>
+<tr><td>其他 App 設定（淺色／深色、文字大小、週曆與提醒設定、便利貼排序、App 鎖是否開啟、是否已連接 Google Drive）</td><td>App 私有的偏好設定（DataStore）</td><td>否</td></tr>
+<tr><td>同步紀錄（上次同步時間、雲端檔案的版本號與內容副本，用來判斷哪些需要更新）</td><td>App 私有空間</td><td>否；中斷 Google Drive 連接時刪除</td></tr>
+<tr><td>StickyTask Pro 的購買狀態（方案、到期日；不含付款或個人資料）</td><td>App 私有空間，經 <strong>Android Keystore</strong> 加密</td><td>否</td></tr>
+</table>
+<p>上述資料<strong>不會</strong>包含在 Android 的雲端備份中（同步由 Google Drive 負責，舊備份還原回來會和同步互相覆蓋）；換手機時使用系統的「裝置對裝置轉移」會一併帶過去。解除安裝本 App 時，Android 會一併刪除上述所有本機資料。</p>
+<p>快速輸入的日期時間辨識（例如「明天下午3點 看牙醫」）完全在你的裝置上進行。</p>
+<p><strong>主畫面小工具</strong>：小工具在你的裝置上讀取本 App 的資料來顯示今天的待辦、進度或你選的便利貼；每個小工具選了哪一張便利貼存在 App 私有空間。開啟 App 鎖時，小工具只顯示「已上鎖」。這些資料不會傳給我們。</p>
+<p><strong>Wear OS 手錶</strong>：如果你在配對的手錶上安裝本 App，手機會把今天與這一週的待辦、便利貼的標題與內容等顯示所需的資料，透過 Google Play 服務的 Wearable 資料層傳到你的手錶，由手錶上的本 App 顯示在 App、錶面複雜功能與資訊方塊。手錶只顯示、不會把資料傳回手機，也沒有自己的網路連線或帳號。開啟 App 鎖時，手機只傳筆數，不傳任何標題與內容。這些資料只在你的手機與手錶之間傳送，不經過我們；解除手錶上的本 App 會刪除手錶上的資料。</p>
+<p><strong>匯出與備份檔</strong>：「設定 → 資料」的匯出 CSV 與備份（JSON），只會在你按下後，存到你在系統檔案選擇器中自己挑的位置；從備份還原或「從 iPhone／iPad／Mac 搬過來」時，本 App 只讀取你選的那一個檔案。這些檔案不會傳給我們，存到哪裡（例如雲端硬碟）、要不要分享由你決定。</p>
+<h2>3. Google Drive 同步（選用）</h2>
+<ul>
+<li><strong>完全選用</strong>：在「設定 → Google Drive 同步」按「連接 Google 帳號」才會開始。不連接也能正常使用所有功能，資料只存在這台裝置。</li>
+<li><strong>存在你自己的 Google Drive</strong>：待辦、便利貼、子任務、清單、標籤、最近刪除與主題選擇，會存到你的 Google Drive 中本 App 專用的隱藏資料夾（App 資料夾，<code>appDataFolder</code>），在你登入同一個 Google 帳號的 Android 手機與平板之間同步。資料只在你的裝置與你的 Google Drive 之間傳輸，<strong>不經過我們，我們也無法讀取</strong>。</li>
+<li><strong>最小權限</strong>：本 App 只要求 <code>drive.appdata</code> 範圍，<strong>只能存取本 App 自己的隱藏資料夾</strong>，無法看到、讀取或修改你 Google Drive 中的任何其他檔案。這個資料夾在 Google Drive 的檔案清單中看不到，會佔用你的 Google 帳號儲存空間。</li>
+<li><strong>授權方式</strong>：透過 Google 的官方授權畫面，你的帳號密碼由 Google 處理，本 App 不會取得。授權由 Google Play 服務管理，本 App 不保存更新權杖，也不讀取你的姓名或電子郵件。</li>
+<li><strong>傳輸加密</strong>：所有連線一律使用 HTTPS。</li>
+<li><strong>何時同步</strong>：連接時、App 開著時約每分鐘、你修改後約 30 秒，以及在背景約每 6 小時，只在有網路時進行。</li>
+<li><strong>中斷連接</strong>：在「設定」按「中斷連接」即停止同步，並刪除裝置上的同步紀錄，本機的待辦與便利貼不受影響。已存在 Google Drive 的資料可以在 Google Drive 網頁版的「設定 → 管理應用程式」中，對「貼心待辦」選擇「刪除隱藏的應用程式資料」；你也可以在 Google 帳號的「第三方應用程式與服務」移除本 App 的存取權。</li>
+<li><strong>不與 iPhone、iPad、Mac 互通</strong>：iOS 版使用 iCloud，兩者的資料不互通。</li>
+</ul>
+<p>Google Drive 上的資料由 Google 依其<a href="https://policies.google.com/privacy">隱私權政策</a>處理。</p>
+<h3>Google 使用者資料</h3>
+<p>本 App 對從 Google API 取得之資訊的使用與傳輸，遵守<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其中的「有限使用（Limited Use）」規定：Google Drive 的存取權僅用於在你的裝置之間同步你自己的待辦與便利貼（上傳、列出、下載本 App 隱藏資料夾中的檔案），不用於其他任何目的，不會轉移給任何人，也不會被我們或任何第三方讀取。</p>
+<h2>4. 通知與提醒</h2>
+<p>到期提醒與便利貼每日提醒都是在你的裝置上排程的本機通知，不經過任何伺服器。Android 13 以上會詢問通知權限；「精確提醒」需要你在系統設定允許「鬧鐘與提醒」，沒有允許時提醒可能會晚幾分鐘出現。你可以隨時在系統設定中關閉。</p>
+<h3>行事曆（Pro，選用）</h3>
+<p>只有在你開啟「行事曆行程」時，本 App 才會詢問行事曆權限（<code>READ_CALENDAR</code>）。行程只在你的裝置上以<strong>唯讀</strong>方式顯示在週曆與單日詳情：本 App 不會修改或新增行程，也不會把行程上傳、儲存或同步到任何地方（包括 Google Drive 同步）。你勾掉的行事曆只記在這台裝置。你可以隨時關閉這個功能，或在系統設定中收回行事曆權限。</p>
+<h2>5. App 鎖</h2>
+<p>開啟 App 鎖時，本 App 使用 Android 系統的生物辨識或螢幕鎖定（指紋、臉部、PIN、圖形或密碼）驗證。驗證由系統進行，本 App 不會取得或儲存你的指紋、臉部資料或密碼。開啟 App 鎖時，最近使用的 App 畫面也不會顯示內容。</p>
+<h2>6. App 內購買（StickyTask Pro）</h2>
+<ul>
+<li><strong>付款由 Google 處理</strong>：購買 StickyTask Pro（月訂閱、年訂閱或一次買斷）時，付款完全在 Google Play 進行。我們不會取得你的姓名、Google 帳號、信用卡或任何付款資料。</li>
+<li><strong>購買狀態只在裝置上驗證</strong>：本 App 使用 Google Play 結帳程式庫，在你的裝置上向 Google Play 查詢購買紀錄，判斷是否開啟 Pro 功能。購買紀錄不會傳送給我們，我們也沒有伺服器可以接收。</li>
+<li><strong>離線使用</strong>：最近一次確認的購買狀態（方案與到期日）加密存放在 App 私有空間，讓你在沒有網路時仍可使用 Pro；連上網路後以 Google Play 的紀錄為準。</li>
+<li>訂閱、買斷、取消與退款由 Google 依其條款處理。方案說明見使用條款。Google Drive 同步是免費功能，不需要 Pro。</li>
+</ul>
+<h2>7. 權限與網路</h2>
+<ul>
+<li><strong>網路</strong>（<code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>）：只用於 Google Drive 同步、Google Play 購買，以及判斷是否有網路再同步。</li>
+<li><strong>通知</strong>（<code>POST_NOTIFICATIONS</code>，Android 13 以上）：到期提醒與便利貼每日提醒。</li>
+<li><strong>鬧鐘與提醒</strong>（<code>SCHEDULE_EXACT_ALARM</code>）：讓提醒準時出現（第 4 節）。</li>
+<li><strong>開機完成</strong>（<code>RECEIVE_BOOT_COMPLETED</code>）：重新開機、改了時間或時區後重新排定提醒；WorkManager 也用它在重新開機後繼續同步。</li>
+<li><strong>生物辨識</strong>（<code>USE_BIOMETRIC</code>）：App 鎖（第 5 節）。</li>
+<li><strong>行事曆</strong>（<code>READ_CALENDAR</code>）：只在開啟「行事曆行程」時詢問，唯讀顯示行程（第 4 節「行事曆」）。</li>
+<li><strong>喚醒鎖定、前景服務</strong>（<code>WAKE_LOCK</code>、<code>FOREGROUND_SERVICE</code>）：由系統元件 WorkManager 宣告，讓同步不被休眠中斷。</li>
+<li><strong>Google Play 結帳</strong>（<code>com.android.vending.BILLING</code>）：App 內購買。</li>
+<li>本 App <strong>不使用</strong>麥克風、相機、位置、聯絡人、相簿或儲存空間權限，也不使用廣告 ID。</li>
+<li>本 App 使用 <strong>Google Play 服務</strong>的授權元件取得 Google Drive 的存取權，並使用 <strong>Google Play 結帳程式庫</strong>處理購買；沒有內建任何廣告、分析或當機回報 SDK。</li>
+</ul>
+<h2>8. 兒童隱私</h2>
+<p>本 App 為一般用途的待辦工具，並非以兒童為對象。我們不向任何人蒐集個人資料，包含兒童。</p>
+<h2>9. 你的權利</h2>
+<p>由於我們不持有你的任何資料，你的資料完全由你掌控：可隨時在 App 內刪除項目（刪除會同步到你的 Google Drive）、中斷 Google Drive 連接，或刪除 App 清除所有本機資料；Google Drive 上的資料可依第 3 節的方式刪除。</p>
+<h2>10. 本政策的變更</h2>
+<p>若本 App 新增任何涉及資料處理的功能，我們會更新本頁並修改上方的「最後更新」日期，重大變更會在 Google Play 的版本說明中一併告知。</p>
+<h2>11. 聯絡我們</h2>
+<p>對本隱私權政策有任何疑問，歡迎來信：<a href="mailto:socky.lee@gmail.com">socky.lee@gmail.com</a>（開發者：Shuo-Chi Li，台灣）</p>
+</section>
+
+<section class="lang" id="en" lang="en">
+<p class="sub">StickyTask · Android phones, tablets and Wear OS watches · Last updated: December 21, 2026</p>
+<p>Thank you for using StickyTask ("the App"). The App is developed and published by Shuo-Chi Li ("we", "us"). This policy explains how the App handles your data.</p>
+<div class="tldr"><strong>The short version:</strong> we have no servers, no account system, and no ads, analytics, or tracking of any kind. Your tasks and sticky notes are stored only on your device.If you turn on Google Drive sync, they are stored in a hidden folder for the App in <strong>your own Google Drive</strong>, sent directly from your device, never through us, and we cannot read them.</div>
+<h2>1. Data we do not collect</h2>
+<p>We do not have any of the following:</p>
+<ul>
+<li>Servers, member databases, or account systems of our own</li>
+<li>Advertising, usage analytics, crash reporting, or any tracking tools</li>
+<li>Any mechanism that collects your name, email, phone number, location, or other contact information</li>
+</ul>
+<p>As a result, we cannot see your tasks, sticky notes, lists, or tags, and we cannot see your Google Drive.</p>
+<h2>2. Data stored on your device</h2>
+<table>
+<tr><th>Data</th><th>Where it is stored</th><th>Leaves the device?</th></tr>
+<tr><td>Tasks and sticky notes (title, notes, date and time, reminders, repeat rule, priority, flag, subtasks, completion), lists, and tags</td><td>The App's private database. Deleted items move to Recently Deleted and are removed after 30 days.</td><td>Only if you turn on Google Drive sync (see section 3)</td></tr>
+<tr><td>Your theme</td><td>The App's private preferences (DataStore)</td><td>Only if you turn on Google Drive sync (see section 3)</td></tr>
+<tr><td>Other App settings (light/dark, text size, week and reminder settings, sticky-note sort order, whether App Lock is on, whether Google Drive is connected)</td><td>The App's private preferences (DataStore)</td><td>No</td></tr>
+<tr><td>Sync records (last sync time, and the version numbers and copies of cloud files used to tell what needs updating)</td><td>The App's private storage</td><td>No. Deleted when you disconnect Google Drive.</td></tr>
+<tr><td>StickyTask Pro purchase status (plan and expiration date; no payment or personal data)</td><td>The App's private storage, encrypted with the <strong>Android Keystore</strong></td><td>No</td></tr>
+</table>
+<p>This data is <strong>not</strong> included in Android's cloud backup (Google Drive sync handles that, and restoring an old backup would conflict with sync). It is included when you move to a new phone with the system's device-to-device transfer.Uninstalling the App removes all of this local data.</p>
+<p>Recognizing dates and times as you type (for example, "dentist tomorrow 3pm") happens entirely on your device.</p>
+<p><strong>Home screen widgets</strong>: widgets read the App's data on your device to show today's tasks, your progress, or the sticky note you picked; which note each widget shows is stored in the App's private storage. When App Lock is on, widgets only show "Locked". None of this is sent to us.</p>
+<p><strong>Wear OS watch:</strong> if you install the App on a paired watch, your phone sends what the watch needs to display (today's and this week's tasks, and your sticky notes' titles and contents) to your watch through the Wearable Data Layer of Google Play services.The App on the watch shows it in the app, a watch face complication, and a tile. The watch only displays this data; it never sends it back to the phone and has no network connection or account of its own. When App Lock is on, the phone sends only counts, never titles or contents.This data travels only between your phone and your watch, never through us. Uninstalling the App from the watch removes its data there.</p>
+<p><strong>Exports and backup files:</strong> Export CSV and Back Up (JSON) in Settings → Data save a file only when you tap them, to the location you pick in the system file picker.When you restore from a backup or use "Move from iPhone, iPad or Mac", the App reads only the one file you choose. These files are never sent to us; where you keep them (for example, a cloud drive) and whether you share them is up to you.</p>
+<h2>3. Google Drive sync (optional)</h2>
+<ul>
+<li><strong>Entirely optional:</strong> sync starts only when you tap "Connect Google Account" in Settings → Google Drive Sync. Every feature works without it, and your data then stays on this device.</li>
+<li><strong>Stored in your own Google Drive:</strong> tasks, sticky notes, subtasks, lists, tags, Recently Deleted, and your theme are stored in a hidden folder for the App in your Google Drive(the app data folder, <code>appDataFolder</code>) and sync across the Android phones and tablets signed in to the same Google Account. Data travels only between your devices and your Google Drive, <strong>never through us, and we cannot read it</strong>.</li>
+<li><strong>Minimal access:</strong> the App requests only the <code>drive.appdata</code> scope. It <strong>can access only its own hidden folder</strong> and cannot see, read, or change any other file in your Google Drive. The folder does not appear in your Google Drive file list and counts toward your Google Account storage.</li>
+<li><strong>Sign-in:</strong> authorization uses Google's official consent screen; Google handles your password and the App never receives it. Authorization is managed by Google Play services. The App does not store refresh tokens and does not read your name or email address.</li>
+<li><strong>Encryption in transit:</strong> all connections use HTTPS.</li>
+<li><strong>When it syncs:</strong> when you connect, about every minute while the App is open, about 30 seconds after you make a change, and about every 6 hours in the background, only when a network is available.</li>
+<li><strong>Disconnecting:</strong> tap "Disconnect" in Settings to stop syncing and delete the sync records on the device. Your tasks and sticky notes on the device are not affected. To delete the data already in Google Drive, open Google Drive on the web, go to Settings → Manage apps, and choose "Delete hidden app data" for StickyTask. You can also remove the App's access under "Third-party apps &amp; services" in your Google Account.</li>
+<li><strong>Not shared with iPhone, iPad, or Mac:</strong> the iOS version uses iCloud, and the two do not exchange data.</li>
+</ul>
+<p>Data in Google Drive is handled by Google under its <a href="https://policies.google.com/privacy">Privacy Policy</a>.</p>
+<h3>Google user data</h3>
+<p>The App's use and transfer of information received from Google APIs adheres to the<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,including the Limited Use requirements. Google Drive access is used only to sync your own tasks and sticky notes between your devices (uploading, listing, and downloading files in the App's hidden folder).It is used for no other purpose, is not transferred to anyone, and is not read by us or any third party.</p>
+<h2>4. Notifications and reminders</h2>
+<p>Due-date reminders and daily sticky-note reminders are local notifications scheduled on your device; they never pass through a server. Android 13 and later ask for notification permission."Exact reminders" need you to allow "Alarms &amp; reminders" in system Settings; without it, reminders may arrive a few minutes late. You can turn these off at any time in system Settings.</p>
+<h3>Calendar (Pro, optional)</h3>
+<p>The App asks for calendar access (<code>READ_CALENDAR</code>) only when you turn on "Calendar Events". Events are shown <strong>read-only</strong>, on your device only, in the weekly calendar and day details.The App never changes or adds events, and never uploads, stores, or syncs them anywhere (including Google Drive sync). The calendars you uncheck are remembered on this device only.You can turn the feature off at any time or revoke calendar access in system Settings.</p>
+<h2>5. App Lock</h2>
+<p>When App Lock is on, the App uses Android's biometric or screen-lock check (fingerprint, face, PIN, pattern, or password).The system performs the check; the App never receives or stores your fingerprint, face data, or password. While App Lock is on, the App's content is also hidden in the recent apps screen.</p>
+<h2>6. In-app purchases (StickyTask Pro)</h2>
+<ul>
+<li><strong>Payments are handled by Google.</strong> When you buy StickyTask Pro (a monthly or yearly subscription, or Lifetime), payment takes place entirely in Google Play. We never receive your name, Google Account, card, or any payment details.</li>
+<li><strong>Purchases are verified on your device.</strong> The App uses the Google Play Billing Library to check your purchase records with Google Play on your device. Purchase records are not sent to us, and we have no server to receive them.</li>
+<li><strong>Offline use:</strong> the most recently confirmed purchase status (plan and expiration date) is stored encrypted in the App's private storage so Pro keeps working offline. Once online, Google Play's records take precedence.</li>
+<li>Subscriptions, Lifetime purchases, cancellations, and refunds are handled by Google under its terms. See the Terms of Use for plan details. Google Drive sync is free and does not require Pro.</li>
+</ul>
+<h2>7. Permissions and network</h2>
+<ul>
+<li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): used only for Google Drive sync, Google Play purchases, and checking for a connection before syncing.</li>
+<li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>, Android 13 and later): due-date reminders and daily sticky-note reminders.</li>
+<li><strong>Alarms &amp; reminders</strong> (<code>SCHEDULE_EXACT_ALARM</code>): deliver reminders on time (section 4).</li>
+<li><strong>Boot completed</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): reschedule reminders after a restart or a change of time or time zone; WorkManager also uses it to resume sync after a restart.</li>
+<li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>): App Lock (section 5).</li>
+<li><strong>Calendar</strong> (<code>READ_CALENDAR</code>): requested only when you turn on "Calendar Events"; events are shown read-only (section 4, "Calendar").</li>
+<li><strong>Wake lock and foreground service</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): declared by the system component WorkManager so sync is not interrupted by sleep.</li>
+<li><strong>Google Play Billing</strong> (<code>com.android.vending.BILLING</code>): in-app purchases.</li>
+<li>The App <strong>does not use</strong> the microphone, camera, location, contacts, photo library, or storage permissions, and does not use the advertising ID.</li>
+<li>The App uses the <strong>Google Play services</strong> authorization component to access Google Drive and the <strong>Google Play Billing Library</strong> for purchases. It includes no advertising, analytics, or crash-reporting SDKs.</li>
+</ul>
+<h2>8. Children's privacy</h2>
+<p>The App is a general-purpose to-do tool and is not directed at children. We do not collect personal data from anyone, including children.</p>
+<h2>9. Your rights</h2>
+<p>Because we hold none of your data, you stay in full control: delete items in the App (deletions sync to your Google Drive), disconnect Google Drive, or delete the App to remove all local data at any time.Data in Google Drive can be deleted as described in section 3.</p>
+<h2>10. Changes to this policy</h2>
+<p>If the App adds any feature that processes data, we will update this page and the "Last updated" date above. Significant changes will also be noted in the Google Play release notes.</p>
+<h2>11. Contact</h2>
+<p>Questions about this policy? Email <a href="mailto:socky.lee@gmail.com">socky.lee@gmail.com</a> (developer: Shuo-Chi Li, Taiwan).</p>
+</section>
+
+<footer><a href="./">貼心待辦 StickyTask</a><a href="terms-android.html">使用條款 Terms of Use</a><a href="privacy-android.html">隱私權政策 Privacy Policy</a><a href="support-android.html">支援 Support</a></footer>
+</main>
+</body>
+</html>
