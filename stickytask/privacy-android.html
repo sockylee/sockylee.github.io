@@ -12,7 +12,7 @@
 <nav class="langs"><a href="#zh">繁體中文</a><a href="#en">English</a></nav>
 
 <section class="lang" id="zh">
-<p class="sub">貼心待辦（StickyTask）· Android 手機、平板與 Wear OS 手錶 · 最後更新：2026 年 12 月 21 日</p>
+<p class="sub">貼心待辦（StickyTask）· Android 手機、平板與 Wear OS 手錶 · 最後更新：2026 年 12 月 22 日</p>
 <p>感謝你使用「貼心待辦」（StickyTask，以下稱「本 App」）。本 App 由 Shuo-Chi Li（以下稱「我們」）開發與發行。本文件說明本 App 如何處理你的資料。</p>
 <div class="tldr"><strong>簡短版本</strong>：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。你的待辦與便利貼只存在你的裝置；如果你開啟 Google Drive 同步，資料會存到<strong>你自己的 Google Drive</strong> 中本 App 專用的隱藏資料夾，由你的裝置直接傳送，不經過我們，我們也無法讀取。</div>
 <h2>1. 我們不蒐集的資料</h2>
@@ -37,6 +37,7 @@
 <p><strong>主畫面小工具</strong>：小工具在你的裝置上讀取本 App 的資料來顯示今天的待辦、進度或你選的便利貼；每個小工具選了哪一張便利貼存在 App 私有空間。開啟 App 鎖時，小工具只顯示「已上鎖」。這些資料不會傳給我們。</p>
 <p><strong>Wear OS 手錶</strong>：如果你在配對的手錶上安裝本 App，手機會把今天與這一週的待辦、便利貼的標題與內容等顯示所需的資料，透過 Google Play 服務的 Wearable 資料層傳到你的手錶，由手錶上的本 App 顯示在 App、錶面複雜功能與資訊方塊。手錶只顯示、不會把資料傳回手機，也沒有自己的網路連線或帳號。開啟 App 鎖時，手機只傳筆數，不傳任何標題與內容。這些資料只在你的手機與手錶之間傳送，不經過我們；解除手錶上的本 App 會刪除手錶上的資料。</p>
 <p><strong>匯出與備份檔</strong>：「設定 → 資料」的匯出 CSV 與備份（JSON），只會在你按下後，存到你在系統檔案選擇器中自己挑的位置；從備份還原或「從 iPhone／iPad／Mac 搬過來」時，本 App 只讀取你選的那一個檔案。這些檔案不會傳給我們，存到哪裡（例如雲端硬碟）、要不要分享由你決定。</p>
+<p><strong>與《隨時記》串接</strong>：如果你在同一台裝置上也安裝了同一開發者的《隨時記》，可以把筆記本裡的便利貼排入本 App 的待辦（選取後按「排入待辦」或拖曳過來）。《隨時記》會把便利貼的文字、顏色、筆記本名稱與回到原筆記的連結直接交給本 App，之後便利貼改了文字也會再送一次；本 App 會把這些待辦的狀態（未完成、已完成、已刪除與完成時間）回傳給《隨時記》，讓它在便利貼上標示。兩個 App 每次交換前都會確認對方是同一開發者簽署的正式 App。這些資料只在你的裝置上的兩個 App 之間傳遞，不經過網路、不經過我們，也不會交給其他 App；排入的待辦和其他待辦一樣存放與同步（見第 3 節）。</p>
 <h2>3. Google Drive 同步（選用）</h2>
 <ul>
 <li><strong>完全選用</strong>：在「設定 → Google Drive 同步」按「連接 Google 帳號」才會開始。不連接也能正常使用所有功能，資料只存在這台裝置。</li>
@@ -88,7 +89,7 @@
 </section>
 
 <section class="lang" id="en" lang="en">
-<p class="sub">StickyTask · Android phones, tablets and Wear OS watches · Last updated: December 21, 2026</p>
+<p class="sub">StickyTask · Android phones, tablets and Wear OS watches · Last updated: December 22, 2026</p>
 <p>Thank you for using StickyTask ("the App"). The App is developed and published by Shuo-Chi Li ("we", "us"). This policy explains how the App handles your data.</p>
 <div class="tldr"><strong>The short version:</strong> we have no servers, no account system, and no ads, analytics, or tracking of any kind. Your tasks and sticky notes are stored only on your device.If you turn on Google Drive sync, they are stored in a hidden folder for the App in <strong>your own Google Drive</strong>, sent directly from your device, never through us, and we cannot read them.</div>
 <h2>1. Data we do not collect</h2>
@@ -113,6 +114,7 @@
 <p><strong>Home screen widgets</strong>: widgets read the App's data on your device to show today's tasks, your progress, or the sticky note you picked; which note each widget shows is stored in the App's private storage. When App Lock is on, widgets only show "Locked". None of this is sent to us.</p>
 <p><strong>Wear OS watch:</strong> if you install the App on a paired watch, your phone sends what the watch needs to display (today's and this week's tasks, and your sticky notes' titles and contents) to your watch through the Wearable Data Layer of Google Play services.The App on the watch shows it in the app, a watch face complication, and a tile. The watch only displays this data; it never sends it back to the phone and has no network connection or account of its own. When App Lock is on, the phone sends only counts, never titles or contents.This data travels only between your phone and your watch, never through us. Uninstalling the App from the watch removes its data there.</p>
 <p><strong>Exports and backup files:</strong> Export CSV and Back Up (JSON) in Settings → Data save a file only when you tap them, to the location you pick in the system file picker.When you restore from a backup or use "Move from iPhone, iPad or Mac", the App reads only the one file you choose. These files are never sent to us; where you keep them (for example, a cloud drive) and whether you share them is up to you.</p>
+<p><strong>Working with Jotverse:</strong> if the same developer's Jotverse is also installed on the same device, you can send sticky notes from a notebook to your to-dos in the App (select them and tap "Add to Tasks", or drag them over).Jotverse hands the note's text, color, notebook name, and a link back to the original note directly to the App, and sends it again if you later edit the note's text. The App sends the status of those to-dos (open, completed, or deleted, and when they were completed) back to Jotverse so it can mark the notes.Before every exchange, each app checks that the other is the genuine app signed by the same developer. This data travels only between the two apps on your device, never over the network or through us, and is never given to other apps. To-dos added this way are stored and synced like any other to-do (see section 3).</p>
 <h2>3. Google Drive sync (optional)</h2>
 <ul>
 <li><strong>Entirely optional:</strong> sync starts only when you tap "Connect Google Account" in Settings → Google Drive Sync. Every feature works without it, and your data then stays on this device.</li>
