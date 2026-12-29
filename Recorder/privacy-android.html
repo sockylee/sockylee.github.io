@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隱私權政策（Android 版） — 隨手錄</title>
-<meta name="description" content="「隨手錄」Android 版的隱私權政策：沒有伺服器、不收集個人資料，錄音只存在你的裝置與你自己授權的雲端帳號。">
+<meta name="description" content="「隨手錄」Android 版的隱私權政策：無廣告、無追蹤，錄音只存在你的裝置與你自己授權的雲端帳號，開發者拿不到你的錄音。">
 <meta name="theme-color" content="#0F766E">
 <link rel="icon" href="icon.png" type="image/png">
 <style>
@@ -63,15 +63,15 @@
 <p>感謝你使用「隨手錄」（以下稱「本 App」）。本 App 由個人開發者 Shuo-Chi Li（以下稱「我們」）開發與發行。本文件說明本 App 如何處理你的資料。</p>
 
 <div class="box">
-  <p class="key" style="margin:0">簡短版本：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。錄音預設只存在你的裝置上；只有在你主動上傳、或自行開啟「存檔後自動備份」時，錄音才會由你的裝置直接傳到你自己授權的雲端帳號，完全不經過我們。你也可以自己把錄音分享到其他 App。</p>
+  <p class="key" style="margin:0">簡短版本：我們拿不到你的錄音，也沒有任何廣告、分析或追蹤。錄音預設只存在你的裝置上；只有在你主動上傳、或自行開啟「存檔後自動備份」時，錄音才會由你的裝置直接傳到你自己授權的雲端帳號，完全不經過我們。你也可以自己把錄音分享到其他 App。使用本 App 不需要帳號；只有使用「三 App 套裝」時才會登入 Google 帳號，我們的伺服器只保存確認套裝所需的購買資料（見第 4 節）。</p>
 </div>
 
 <h2>1. 我們不蒐集的資料</h2>
 <p>我們<strong>沒有</strong>下列任何一項：</p>
 <ul>
-  <li>自建的伺服器、會員資料庫或帳號系統</li>
+  <li>保存或經手錄音內容的伺服器</li>
   <li>廣告、使用分析、當機回報或任何追蹤工具</li>
-  <li>蒐集你的姓名、電子郵件、電話、位置或任何聯絡資訊的機制</li>
+  <li>保存你的姓名、電子郵件、電話、位置或任何聯絡資訊的資料庫</li>
 </ul>
 <p>因此我們<strong>無法</strong>看到你的錄音、錄音名稱、你連接了哪些雲端，或你在雲端上存了什麼。</p>
 
@@ -83,6 +83,7 @@
   <tr><td>雲端檔案清單暫存（各雲端備份資料夾中音訊檔的檔名、大小、修改時間）</td><td>App 私有內部儲存空間（<code>files/cloud_list_cache.json</code>）</td><td>否（取消連接該雲端時刪除）</td></tr>
   <tr><td>App 設定（自動備份、僅 Wi-Fi 上傳、是否看過導覽）</td><td>App 私有偏好設定（DataStore）</td><td>否</td></tr>
   <tr><td>隨手錄 Pro 的購買狀態（方案、到期日；離線時使用）</td><td>App 私有空間</td><td>否</td></tr>
+  <tr><td>套裝的登入資料與狀態（登入憑證、帳號代碼、用來顯示的電子郵件、方案與到期日；只有使用套裝時）</td><td>經 <strong>Android Keystore</strong> 加密後存放在 App 私有空間，不進系統備份與裝置轉移</td><td>登入憑證會傳到我們的伺服器確認套裝（見第 4 節）；電子郵件只用來在設定頁顯示</td></tr>
   <tr><td>雲端帳號憑證</td><td>Synology 的密碼、Dropbox 與 OneDrive 的更新權杖，一律經 <strong>Android Keystore</strong> 以 AES-GCM 加密後才存放在 App 私有空間；Google Drive 的授權由 Google Play 服務管理，本 App 不保存其更新權杖</td><td>否（僅在向該雲端服務驗證身分時使用）</td></tr>
 </table>
 <p>錄音檔與資料庫<strong>已排除</strong>於 Android 自動備份與裝置轉移之外（系統備份有容量上限，錄音檔很容易超過）。換手機前請先將錄音上傳到你的雲端。</p>
@@ -98,7 +99,7 @@
   <li><strong>下載</strong>：只有在你點選某個雲端上的錄音時，本 App 才會把該檔案下載到你的裝置。</li>
   <li><strong>改名</strong>：你在 App 內為已備份的錄音改名時，本 App 會把雲端上對應的檔案改成新檔名，不會重新上傳內容。若雲端上已經有新檔名的同一段錄音，本 App 會刪除舊檔名的那一份以取代它，讓雲端只保留一份。這是本 App 唯一會刪除雲端檔案的情況，只限於與該錄音相同、被新檔名取代的舊檔。</li>
   <li><strong>清單暫存</strong>：雲端檔案清單（上述檔名、大小與修改時間）會暫存在你的裝置上，供離線時顯示；取消連接某個雲端時，會一併刪除該雲端的暫存。</li>
-  <li><strong>不經過我們</strong>：以上資料只在你的裝置與你的雲端帳號之間直接傳輸。我們沒有伺服器，不會經手或取得任何內容。</li>
+  <li><strong>不經過我們</strong>：以上資料只在你的裝置與你的雲端帳號之間直接傳輸，不會傳到我們的伺服器，我們不會經手或取得任何內容。</li>
   <li><strong>傳輸加密</strong>：所有連線一律使用 HTTPS。</li>
   
   <li><strong>取消連接</strong>：在「設定」按「取消連接」即刪除裝置上的該服務憑證、雲端檔案清單暫存，以及尚未完成的上傳工作。已上傳的檔案留在你的雲端帳號，由你自行管理或刪除。</li>
@@ -116,9 +117,20 @@
 <h2>4. App 內購買（隨手錄 Pro）</h2>
 <ul>
   <li><strong>付款由 Google 處理</strong>：購買「隨手錄 Pro」（月訂閱、年訂閱或一次買斷）時，付款完全在 Google Play 進行。我們<strong>不會</strong>取得你的姓名、Google 帳號、信用卡或任何付款資料。</li>
-  <li><strong>購買狀態只在裝置上驗證</strong>：本 App 使用 Google Play 結帳服務（Play Billing Library），在你的裝置上向 Google Play 查詢購買紀錄，判斷是否開啟 Pro 功能。購買紀錄<strong>不會傳送給我們</strong>，我們也沒有伺服器可以接收。</li>
-  <li><strong>離線使用</strong>：最近一次確認的購買狀態（方案與到期日，不含任何付款或個人資料）存放在 App 私有空間，讓你在沒有網路時仍可使用 Pro；連上網路後會以 Google Play 的紀錄為準。</li>
+  <li><strong>「隨手錄 Pro」只在裝置上驗證</strong>：本 App 使用 Google Play 結帳服務（Play Billing Library），在你的裝置上向 Google Play 查詢購買紀錄，判斷是否開啟 Pro 功能。「隨手錄 Pro」的購買紀錄<strong>不會傳送給我們</strong>，也不需要登入。</li>
+  <li><strong>離線使用</strong>：最近一次確認的購買狀態（方案與到期日，不含任何付款資料）存放在 App 私有空間，讓你在沒有網路時仍可使用 Pro；連上網路後會以最新的紀錄為準。</li>
   <li>訂閱、取消與退款由 Google 依其條款與<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">隱私權政策</a>處理。方案與續訂說明見<a href="terms.html">使用條款</a>。</li>
+</ul>
+
+<h3 id="bundle">三 App 套裝（2.2.0 起）</h3>
+<p>套裝在隨手錄、隨時記、貼心待辦任一個 App 購買，三個 App 都會解鎖 Pro。三個 App 要知道是同一個人買的，所以<strong>只有</strong>在你購買套裝，或按「已經在其他 App 購買套裝？」時，才會請你登入 Google 帳號。不使用套裝就不會登入，本 App 也不會連線到我們的伺服器。</p>
+<ul>
+  <li><strong>登入</strong>：由 Google 的登入畫面處理，我們不會取得你的密碼。登入時 Google 提供的憑證會傳到我們的伺服器，只用來確認是你本人；憑證裡的電子郵件、姓名等資料不會保存在伺服器上。</li>
+  <li><strong>伺服器保存的資料</strong>：你的 Google 帳號識別碼與登入憑證（都只保存 SHA-256 雜湊值，不是原始內容）、套裝的購買憑證（purchase token）、商品、狀態與到期日。<strong>不包括</strong>電子郵件、姓名、付款資料、錄音或任何 App 內的內容。</li>
+  <li><strong>用途</strong>：只用來確認套裝是否有效，並讓三個 App 解鎖。不用於廣告或分析，也不提供給其他人。</li>
+  <li><strong>存放位置</strong>：伺服器由 <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> 代管。套裝的購買狀態由伺服器向 Google Play 查詢。所有連線一律使用 HTTPS。</li>
+  <li><strong>登出</strong>：「設定 → 隨手錄 Pro → 登出套裝帳號」會刪除這台裝置上的登入資料。</li>
+  <li><strong>刪除帳號</strong>：「設定 → 隨手錄 Pro → 刪除套裝帳號」會刪除伺服器上的帳號、購買紀錄與所有登入憑證，另外兩個 App 會失去套裝。這<strong>不會取消 Google Play 訂閱</strong>，請到 Google Play 取消。用同一個 Google 帳號重新登入可以恢復。無法使用 App 時，可以來信（見第 10 節）要求刪除。</li>
 </ul>
 
 <h2>5. 權限用途</h2>
@@ -127,19 +139,19 @@
   <li><strong>前景服務</strong>（<code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_MICROPHONE</code>）：讓錄音在你切到其他 App 或關閉螢幕後持續進行。錄音期間通知列會顯示「錄音中」常駐通知，你隨時看得到錄音正在進行。</li>
   <li><strong>媒體播放前景服務</strong>（<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>）：播放錄音檔時，讓你在切到其他 App 或關閉螢幕後繼續聽，並在通知列與鎖定畫面顯示播放控制。</li>
   <li><strong>通知</strong>（<code>POST_NOTIFICATIONS</code>，Android 13 以上）：顯示上述錄音中通知。<strong>拒絕不影響錄音功能。</strong></li>
-  <li><strong>網路</strong>（<code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>）：僅用於與你授權的雲端帳號傳輸檔案（上傳、列出、下載與改名），並判斷目前是否為 Wi-Fi（「僅在 Wi-Fi 上傳」）或離線。</li>
+  <li><strong>網路</strong>（<code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>）：用於與你授權的雲端帳號傳輸檔案（上傳、列出、下載與改名）、向 Google Play 查詢購買、使用套裝時向我們的伺服器確認套裝，並判斷目前是否為 Wi-Fi（「僅在 Wi-Fi 上傳」）或離線。</li>
   <li><strong>開機完成、喚醒鎖定</strong>（<code>RECEIVE_BOOT_COMPLETED</code>、<code>WAKE_LOCK</code>）：由系統元件 WorkManager 使用，讓未完成的上傳在重新開機後繼續、上傳期間不被休眠中斷。</li>
 </ul>
 <p>本 App 不使用廣告 ID（已於 manifest 移除 <code>AD_ID</code> 權限），也不使用位置、相機、聯絡人或相片。</p>
 
 <h2>6. 第三方元件</h2>
-<p>本 App 使用 <strong>Google Play 服務</strong>的授權元件取得 Google Drive 的存取權，並使用 <strong>Google Play 結帳程式庫</strong>處理 App 內購買；Dropbox、OneDrive 與 Synology 皆直接以 HTTPS 呼叫官方 API，未使用其他第三方 SDK。本 App 未內建任何廣告、分析或當機回報 SDK。</p>
+<p>本 App 使用 <strong>Google Play 服務</strong>的授權元件取得 Google Drive 的存取權，使用 <strong>Google Play 結帳程式庫</strong>處理 App 內購買，使用套裝時以 <strong>Android 憑證管理工具（Credential Manager）</strong>登入 Google 帳號；Dropbox、OneDrive 與 Synology 皆直接以 HTTPS 呼叫官方 API，未使用其他第三方 SDK。本 App 未內建任何廣告、分析或當機回報 SDK。</p>
 
 <h2>7. 兒童隱私</h2>
-<p>本 App 為一般用途的錄音工具，並非以兒童為對象。我們不向任何人蒐集個人資料，包含兒童。</p>
+<p>本 App 為一般用途的錄音工具，並非以兒童為對象，我們不會刻意蒐集兒童的個人資料。</p>
 
 <h2>8. 你的權利</h2>
-<p>由於我們不持有你的任何資料，你的資料完全由你掌控：可隨時在 App 內刪除錄音、取消雲端連接，或刪除 App 清除所有本機資料；雲端上的檔案請於各雲端服務中管理。</p>
+<p>錄音與設定完全由你掌控：可隨時在 App 內刪除錄音、取消雲端連接，或刪除 App 清除所有本機資料；雲端上的檔案請於各雲端服務中管理。如果你使用過套裝，可以在 App 內刪除套裝帳號，或來信要求查詢、刪除伺服器上的資料（見<a href="#bundle">第 4 節</a>）。</p>
 
 <h2>9. 本政策的變更</h2>
 <p>若本 App 新增任何涉及資料處理的功能，我們會更新本頁並修改上方的「最後更新」日期，重大變更會在 Google Play 的版本說明中一併告知。</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy (Android) — Quick Recorder</title>
-<meta name="description" content="Privacy policy for Quick Recorder on Android: no servers, no personal data collected; recordings stay on your device and in cloud accounts you authorize.">
+<meta name="description" content="Privacy policy for Quick Recorder on Android: no ads, no tracking; recordings stay on your device and in cloud accounts you authorize, and we never receive them.">
 <meta name="theme-color" content="#0F766E">
 <link rel="icon" href="../icon.png" type="image/png">
 <link rel="alternate" hreflang="zh-Hant" href="https://sockylee.github.io/Recorder/privacy-android.html">
@@ -64,15 +64,15 @@
 <p>Thank you for using Quick Recorder (the “App”; 隨手錄 in Chinese). The App is developed and published by Shuo-Chi Li, an individual developer (“we”). This policy explains how the App handles your data.</p>
 
 <div class="box">
-  <p class="key" style="margin:0">In short: we have no servers, no accounts, and no ads, analytics or tracking. Recordings stay on your device by default. They are sent directly from your device to a cloud account you authorized only when you upload them or turn on Auto backup after saving — never through us. You can also share recordings to other apps yourself.</p>
+  <p class="key" style="margin:0">In short: we never receive your recordings, and there are no ads, analytics or tracking. Recordings stay on your device by default. They are sent directly from your device to a cloud account you authorized only when you upload them or turn on Auto backup after saving — never through us. You can also share recordings to other apps yourself. The App doesn’t need an account; you sign in with Google only if you use the three-app Bundle, and our server keeps only the purchase data needed to confirm it (see section 4).</p>
 </div>
 
 <h2>1. Data we don’t collect</h2>
 <p>We do <strong>not</strong> have any of the following:</p>
 <ul>
-  <li>Our own servers, member database or account system</li>
+  <li>A server that stores or handles your recordings</li>
   <li>Advertising, analytics, crash reporting or any tracking tools</li>
-  <li>Any way to collect your name, email, phone number, location or other contact information</li>
+  <li>A database of names, emails, phone numbers, locations or other contact information</li>
 </ul>
 <p>So we <strong>cannot</strong> see your recordings, their names, which clouds you connect, or what you store in them.</p>
 
@@ -84,6 +84,7 @@
   <tr><td>Cloud file list cache (names, sizes and modification times of audio files in each backup folder)</td><td>The App’s private internal storage (<code>files/cloud_list_cache.json</code>)</td><td>No (deleted when you disconnect that cloud)</td></tr>
   <tr><td>Settings (auto backup, Wi-Fi-only upload, tour seen)</td><td>The App’s private preferences (DataStore)</td><td>No</td></tr>
   <tr><td>Quick Recorder Pro purchase status (plan and expiry date, used offline)</td><td>The App’s private storage</td><td>No</td></tr>
+  <tr><td>Bundle sign-in data and status (session credential, account ID, email shown in Settings, plan and expiry date; only if you use the Bundle)</td><td>Encrypted with the <strong>Android Keystore</strong> in the App’s private storage; excluded from system backup and device transfer</td><td>The session credential is sent to our server to confirm the Bundle (see section 4); the email is only shown in Settings</td></tr>
   <tr><td>Cloud credentials</td><td>The Synology password and the Dropbox and OneDrive refresh tokens are always encrypted with AES-GCM using the <strong>Android Keystore</strong> before being stored in the App’s private storage; Google Drive authorization is managed by Google Play services and the App doesn’t keep its refresh token</td><td>No (used only to authenticate with that cloud)</td></tr>
 </table>
 <p>Recordings and the database are <strong>excluded</strong> from Android Auto Backup and device transfer (system backups have a size limit that recordings easily exceed). Upload your recordings to your cloud before switching phones.</p>
@@ -99,7 +100,7 @@
   <li><strong>Download</strong>: the App downloads a file to your device only when you tap a recording that is in the cloud.</li>
   <li><strong>Rename</strong>: when you rename a backed-up recording in the App, the App renames the matching cloud file without uploading it again. If the cloud already has the same recording under the new name, the App deletes the copy with the old name so only one remains. This is the only case in which the App deletes a cloud file, and only the old copy of that same recording.</li>
   <li><strong>List cache</strong>: the cloud file list (names, sizes and modification times) is cached on your device for offline display, and deleted when you disconnect that cloud.</li>
-  <li><strong>Not through us</strong>: all of this goes directly between your device and your cloud account. We have no servers and never handle or receive any content.</li>
+  <li><strong>Not through us</strong>: all of this goes directly between your device and your cloud account. It is never sent to our server, and we never handle or receive any content.</li>
   <li><strong>Encryption in transit</strong>: every connection uses HTTPS.</li>
   <li><strong>Disconnect</strong>: tap Disconnect in Settings to delete that service’s credentials, list cache and pending uploads from your device. Files already uploaded stay in your cloud account for you to manage.</li>
 </ul>
@@ -116,9 +117,20 @@
 <h2>4. In-app purchases (Quick Recorder Pro)</h2>
 <ul>
   <li><strong>Payment is handled by Google</strong>: when you buy Quick Recorder Pro (monthly, yearly or lifetime), payment takes place entirely in Google Play. We <strong>never</strong> receive your name, Google account, card or any payment details.</li>
-  <li><strong>Purchases are verified on your device</strong>: the App uses Google Play Billing (Play Billing Library) to query your purchase records from Google Play on your device to decide whether Pro is on. Purchase records are <strong>not sent to us</strong>, and we have no server to receive them.</li>
-  <li><strong>Offline use</strong>: the last confirmed purchase status (plan and expiry date, with no payment or personal data) is kept in the App’s private storage so Pro works offline; the Google Play record takes precedence once you’re online.</li>
+  <li><strong>Quick Recorder Pro is verified on your device only</strong>: the App uses Google Play Billing (Play Billing Library) to query your purchase records from Google Play on your device to decide whether Pro is on. Quick Recorder Pro purchase records are <strong>not sent to us</strong>, and no sign-in is needed.</li>
+  <li><strong>Offline use</strong>: the last confirmed purchase status (plan and expiry date, with no payment data) is kept in the App’s private storage so Pro works offline; the latest record takes precedence once you’re online.</li>
   <li>Subscriptions, cancellation and refunds are handled by Google under its terms and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. See the <a href="terms.html">Terms of Use</a> for plans and renewal.</li>
+</ul>
+
+<h3 id="bundle">Three-app Bundle (version 2.2.0 and later)</h3>
+<p>Bought in any of Quick Recorder, Jotverse or StickyTask, the Bundle unlocks Pro in all three apps. The apps need to know that the same person bought it, so you are asked to sign in with Google <strong>only</strong> when you buy the Bundle or tap “Already bought the Bundle in another app?”. If you don’t use the Bundle, you never sign in and the App never connects to our server.</p>
+<ul>
+  <li><strong>Sign-in</strong>: handled by Google’s sign-in screen; we never receive your password. The credential Google provides is sent to our server only to confirm it’s you. The email address, name and similar details inside it are not stored on the server.</li>
+  <li><strong>What the server stores</strong>: your Google account identifier and session credential (both only as SHA-256 hashes, not the original values), and the Bundle’s purchase token, product, status and expiry date. It does <strong>not</strong> store your email, name, payment details, recordings or anything else in the App.</li>
+  <li><strong>Purpose</strong>: only to confirm that the Bundle is active and unlock the three apps. It is not used for ads or analytics and not given to anyone else.</li>
+  <li><strong>Where</strong>: the server is hosted by <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> and checks the Bundle’s purchase status with Google Play. Every connection uses HTTPS.</li>
+  <li><strong>Sign out</strong>: Settings → Quick Recorder Pro → Sign out of Bundle account deletes the sign-in data from this device.</li>
+  <li><strong>Delete your account</strong>: Settings → Quick Recorder Pro → Delete Bundle account deletes your account, purchase records and all session credentials from the server, and the other two apps lose the Bundle. It <strong>doesn’t cancel your Google Play subscription</strong>; cancel it in Google Play. Signing in again with the same Google account restores the Bundle. If you can’t use the App, email us (see section 10) to request deletion.</li>
 </ul>
 
 <h2>5. Permissions</h2>
@@ -127,19 +139,19 @@
   <li><strong>Foreground service</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>): keeps recording after you switch apps or turn off the screen. A persistent “Recording” notification is shown while recording, so you always know it is running.</li>
   <li><strong>Media playback foreground service</strong> (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>): lets you keep listening to recordings after switching apps or turning off the screen, with controls in the notification and on the lock screen.</li>
   <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>, Android 13+): shows the recording notification above. <strong>Recording still works if you deny it.</strong></li>
-  <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): used only to transfer files with cloud accounts you authorized (upload, list, download, rename) and to detect Wi-Fi (Upload on Wi-Fi only) or offline status.</li>
+  <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): used to transfer files with cloud accounts you authorized (upload, list, download, rename), to check purchases with Google Play, to confirm the Bundle with our server if you use it, and to detect Wi-Fi (Upload on Wi-Fi only) or offline status.</li>
   <li><strong>Boot completed, wake lock</strong> (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>): used by the system component WorkManager so unfinished uploads resume after a reboot and aren’t interrupted by sleep.</li>
 </ul>
 <p>The App doesn’t use the advertising ID (the <code>AD_ID</code> permission is removed from the manifest) and doesn’t use location, camera, contacts or photos.</p>
 
 <h2>6. Third-party components</h2>
-<p>The App uses <strong>Google Play services</strong> sign-in components for Google Drive access and the <strong>Google Play Billing Library</strong> for in-app purchases. Dropbox, OneDrive and Synology are called directly over HTTPS without other third-party SDKs. The App contains no advertising, analytics or crash-reporting SDK.</p>
+<p>The App uses <strong>Google Play services</strong> sign-in components for Google Drive access, the <strong>Google Play Billing Library</strong> for in-app purchases, and Android’s <strong>Credential Manager</strong> to sign in with Google if you use the Bundle. Dropbox, OneDrive and Synology are called directly over HTTPS without other third-party SDKs. The App contains no advertising, analytics or crash-reporting SDK.</p>
 
 <h2>7. Children’s privacy</h2>
-<p>The App is a general-purpose recorder and is not directed at children. We collect no personal data from anyone, including children.</p>
+<p>The App is a general-purpose recorder and is not directed at children, and we don’t knowingly collect personal data from children.</p>
 
 <h2>8. Your rights</h2>
-<p>Because we hold none of your data, you are fully in control: delete recordings or disconnect clouds in the App at any time, or delete the App to remove all local data. Manage files in the cloud with each cloud service.</p>
+<p>You are fully in control of your recordings and settings: delete recordings or disconnect clouds in the App at any time, or delete the App to remove all local data. Manage files in the cloud with each cloud service. If you have used the Bundle, you can delete the Bundle account in the App, or email us to ask about or delete the data on our server (see <a href="#bundle">section 4</a>).</p>
 
 <h2>9. Changes to this policy</h2>
 <p>If the App adds any feature that processes data, we will update this page and the “Last updated” date above, and mention important changes in the Google Play release notes.</p>
