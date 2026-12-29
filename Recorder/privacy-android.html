@@ -54,7 +54,7 @@
   <img src="icon.png" alt="">
   <div>
     <h1>隱私權政策</h1>
-    <div class="sub">隨手錄 · Android 版 · 最後更新：2026 年 10 月 22 日</div>
+    <div class="sub">隨手錄 · Android 版 · 最後更新：2026 年 12 月 29 日</div>
   </div>
 </header>
 
@@ -63,7 +63,7 @@
 <p>感謝你使用「隨手錄」（以下稱「本 App」）。本 App 由個人開發者 Shuo-Chi Li（以下稱「我們」）開發與發行。本文件說明本 App 如何處理你的資料。</p>
 
 <div class="box">
-  <p class="key" style="margin:0">簡短版本：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。錄音預設只存在你的裝置上；只有在你主動上傳、或自行開啟「存檔後自動備份」時，錄音才會由你的裝置直接傳到你自己授權的雲端帳號，完全不經過我們。</p>
+  <p class="key" style="margin:0">簡短版本：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。錄音預設只存在你的裝置上；只有在你主動上傳、或自行開啟「存檔後自動備份」時，錄音才會由你的裝置直接傳到你自己授權的雲端帳號，完全不經過我們。你也可以自己把錄音分享到其他 App。</p>
 </div>
 
 <h2>1. 我們不蒐集的資料</h2>
@@ -78,7 +78,7 @@
 <h2>2. 儲存在你裝置上的資料</h2>
 <table>
   <tr><th>資料</th><th>存放位置</th><th>是否離開裝置</th></tr>
-  <tr><td>錄音音訊檔（.m4a），以及你從雲端下載回裝置的音訊檔</td><td>App 私有內部儲存空間（<code>files/Recording</code>）與 Room 資料庫</td><td>否（除非你選擇上傳）</td></tr>
+  <tr><td>錄音音訊檔（.m4a），以及你從雲端下載回裝置的音訊檔</td><td>App 私有內部儲存空間（<code>files/Recording</code>）與 Room 資料庫</td><td>否（除非你選擇上傳或分享）</td></tr>
   <tr><td>錄音名稱、建立時間、長度、上傳狀態</td><td>App 私有資料庫</td><td>否</td></tr>
   <tr><td>雲端檔案清單暫存（各雲端備份資料夾中音訊檔的檔名、大小、修改時間）</td><td>App 私有內部儲存空間（<code>files/cloud_list_cache.json</code>）</td><td>否（取消連接該雲端時刪除）</td></tr>
   <tr><td>App 設定（自動備份、僅 Wi-Fi 上傳、是否看過導覽）</td><td>App 私有偏好設定（DataStore）</td><td>否</td></tr>
@@ -104,6 +104,11 @@
   <li><strong>取消連接</strong>：在「設定」按「取消連接」即刪除裝置上的該服務憑證、雲端檔案清單暫存，以及尚未完成的上傳工作。已上傳的檔案留在你的雲端帳號，由你自行管理或刪除。</li>
 </ul>
 <p>錄音上傳後即由各雲端服務依其隱私權政策處理：<a href="https://www.dropbox.com/privacy" target="_blank" rel="noopener">Dropbox</a>、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>、<a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft</a>、<a href="https://www.synology.com/company/legal/privacy" target="_blank" rel="noopener">Synology</a>。</p>
+
+<h3>分享到其他 App</h3>
+<p>你可以自己把錄音分享到其他 App：在檔案列表選一筆錄音，點「分享…」，再從系統的分享視窗選擇要送去的 App。只有你選的那個 App 會收到這一筆錄音的複本，收到後由該 App 依其隱私權政策處理。</p>
+<p>如果你安裝了「隨時記」（Jotverse，同一位開發者的 App），選擇「分享到 Jotverse」，或由隨時記請本 App 錄音時，本 App 會把該筆錄音與它的名稱、長度、錄音時間直接交給這台裝置上的隨時記，不經過網路。</p>
+<p>為了分享而產生的複本存放在本 App 的私有空間，超過 7 天後會在開啟本 App 時自動刪除。</p>
 
 <h3>Google 使用者資料</h3>
 <p>本 App 對從 Google API 取得之資訊的使用與傳輸，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>，包括其中的「有限使用（Limited Use）」規定：Google Drive 的存取權僅用於替你上傳、列出、下載與改名本 App 建立的錄音檔（改名時取代舊檔名的檔案），不用於其他任何目的，不會轉移給任何人，也不會被我們或任何第三方讀取。</p>
