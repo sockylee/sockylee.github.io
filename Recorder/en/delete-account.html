@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete Your Bundle Account — Quick Recorder, Jotverse, StickyTask</title>
+<meta name="description" content="Delete the three-app Bundle account used by Quick Recorder, Jotverse and StickyTask on Android, on the web or in the app, and see what is deleted.">
+<meta name="theme-color" content="#0F766E">
+<link rel="icon" href="../icon.png" type="image/png">
+<link rel="alternate" hreflang="zh-Hant" href="https://sockylee.github.io/Recorder/delete-account.html">
+<style>
+  :root { --teal:#0F766E; --ink:#1E2A38; --muted:#5f6b78; --line:#d7e7e4; --bg:#f8fcfb; --card:#fff; --danger:#B3261E; --on-danger:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  header { display:flex; gap:16px; align-items:center; border-bottom:3px solid var(--teal); padding-bottom:20px; margin-bottom:28px; }
+  header img { width:64px; height:64px; border-radius:15px; }
+  h1 { margin:0 0 4px; font-size:28px; color:var(--teal); }
+  .sub { color:var(--muted); font-size:15px; }
+  h2 { margin:44px 0 12px; font-size:21px; border-left:5px solid var(--teal); padding-left:12px; }
+  ul, ol { padding-left:22px; } li { margin:6px 0; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:20px 0; }
+  .btn { font:inherit; font-weight:600; border-radius:10px; padding:11px 20px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+  .btn.danger { background:var(--danger); border-color:var(--danger); color:var(--on-danger); }
+  .btn:disabled { opacity:.55; cursor:default; }
+  .btn:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline:3px solid var(--teal); outline-offset:2px; }
+  .row { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+  .account { overflow-wrap:anywhere; }
+  #gsi-button { min-height:44px; color-scheme:light; }
+  #status:not(:empty) { margin:16px 0 0; padding:12px 16px; border-left:4px solid var(--teal); background:var(--bg); }
+  #status.error { border-left-color:var(--danger); }
+  dialog { max-width:440px; width:calc(100% - 32px); border:1px solid var(--line); border-radius:14px; padding:22px 24px; background:var(--card); color:var(--ink); }
+  dialog::backdrop { background:rgba(0,0,0,.5); }
+  dialog h3 { margin:0 0 8px; font-size:19px; }
+  [hidden] { display:none !important; }
+  .cta { background:var(--teal); color:#fff; display:inline-block; padding:12px 22px; border-radius:10px; text-decoration:none; font-weight:600; }
+  a { color:var(--teal); } a.cta { color:#fff; }
+  .back { display:inline-block; margin-bottom:24px; font-size:14px; text-decoration:none; }
+  footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8f0ee; --muted:#9fb1ad; --line:#24403c; --bg:#0b1417; --card:#13201f; --teal:#2DD4BF; --danger:#F2B8B5; --on-danger:#601410; }
+    a.cta { color:#0a3f3b; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="../index.html">← Quick Recorder</a> · <a class="back" href="../delete-account.html" lang="zh-Hant">繁體中文</a>
+
+<header>
+  <img src="../icon.png" alt="">
+  <div>
+    <h1>Delete your Bundle account</h1>
+    <div class="sub">Quick Recorder, Jotverse, StickyTask · Android · Last updated: December 30, 2026</div>
+  </div>
+</header>
+
+<p>This page is for three Android apps by Shuo-Chi Li: <strong>Quick Recorder</strong> (隨手錄), <strong>Jotverse</strong> (隨時記) and <strong>StickyTask</strong> (貼心待辦).</p>
+<p>This account is created only when you buy the three-app Bundle or sign in to confirm it. If you have never used the Bundle, you have no account and nothing to delete.</p>
+
+<div class="box"><strong>Deleting the account doesn’t cancel your Google Play subscription.</strong> Cancel it in Google Play → Payments &amp; subscriptions → Subscriptions, or you will continue to be charged.</div>
+
+<h2 id="web">Delete it on this page (takes effect immediately)</h2>
+<div class="box">
+  <noscript><p>This feature needs JavaScript. You can also delete the account in the app or email us, as described below.</p></noscript>
+  <div id="step-signin" hidden>
+    <p>Sign in with the Google account you used to buy or confirm the Bundle. You’ll see the details first; nothing is deleted right away.</p>
+    <div id="gsi-button"></div>
+  </div>
+  <div id="step-confirm" tabindex="-1" hidden>
+    <p class="account">Signed in as: <strong id="account-email"></strong></p>
+    <p>Your account and purchase records on our server will be deleted. Except for the app where you bought the Bundle, the other apps will no longer find your purchase, and Pro unlocked by the Bundle will stop working there.</p>
+    <p>This doesn’t cancel your Google Play subscription or give you a refund. To restore it, first sign in with the same Google account in the app where you bought the Bundle.</p>
+    <p><a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Manage subscriptions in Google Play</a></p>
+    <div class="row">
+      <button type="button" class="btn danger" id="delete-button">Delete account permanently</button>
+      <button type="button" class="btn" id="switch-button">Use another account</button>
+    </div>
+  </div>
+  <p id="status" role="status" aria-live="polite" tabindex="-1"></p>
+</div>
+<p class="sub">Google handles sign-in, and we never receive your password. Your email is only shown on this page and is not stored. The sign-in credential is used only to confirm with our server that it’s you, and is gone when you close the page.</p>
+
+<dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+  <h3 id="confirm-title">Delete your Bundle account permanently?</h3>
+  <p id="confirm-text">This takes effect right away, and the data on our server can’t be recovered.</p>
+  <div class="row">
+    <button type="button" class="btn" id="cancel-button" autofocus>Cancel</button>
+    <button type="button" class="btn danger" id="confirm-button">Delete account permanently</button>
+  </div>
+</dialog>
+
+<h2>Delete it in the app (takes effect immediately)</h2>
+<ol>
+  <li>Open any of the apps where you signed in for the Bundle.</li>
+  <li>In Quick Recorder, go to Settings → Quick Recorder Pro. In StickyTask, go to Settings → Subscription. In Jotverse, find the Pro section in Settings.</li>
+  <li>Tap Delete Bundle account, then sign in with the same Google account to confirm.</li>
+</ol>
+<p>If you have removed the apps, you can reinstall one, tap “Already bought the Bundle in another app?” on the purchase screen, sign in, and then delete the account.</p>
+
+<h2>If you can’t sign in</h2>
+<p>Email us and include the Bundle’s Google Play order number (it starts with GPA and is on the receipt Google Play sent you). We will delete the account and reply within 30 days. Please don’t send passwords or payment details.</p>
+<p><a class="cta" href="mailto:socky.lee@gmail.com?subject=Delete%20Bundle%20account">Email a deletion request</a></p>
+<p>Email: <a href="mailto:socky.lee@gmail.com">socky.lee@gmail.com</a></p>
+
+<h2>What is deleted</h2>
+<ul>
+  <li>Your account (a hash of your Google account identifier)</li>
+  <li>The Bundle’s purchase records (purchase token, product, status and expiry date)</li>
+  <li>Session credentials for all your devices</li>
+</ul>
+<p>After deletion, Pro unlocked by the Bundle stops working in every app except the one where you bought it. While the Bundle is still active, you can restore it: sign in again with the same Google account in the app where you bought it, then in the other apps. Signing in creates the account again.</p>
+
+<h2>What is not deleted</h2>
+<ul>
+  <li>Recordings, notes, tasks and sticky notes in the apps: these are only on your devices and in your own cloud accounts, and we don’t have them. Delete them in the app or in your cloud.</li>
+  <li>Google Play order records, which are kept by Google.</li>
+</ul>
+
+<footer>
+  <a href="support.html">Support</a> · <a href="privacy-android.html">Privacy Policy (Android)</a> · <a href="terms.html">Terms of Use</a> · © 2026 Shuo-Chi Li
+</footer>
+
+</div>
+<script src="../delete-account.js"></script>
+</body>
+</html>

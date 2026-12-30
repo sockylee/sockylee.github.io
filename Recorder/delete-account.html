@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刪除套裝帳號 — 隨手錄、隨時記、貼心待辦</title>
+<meta name="description" content="隨手錄、隨時記、貼心待辦 Android 版：在網頁或 App 刪除三 App 套裝的帳號，以及會刪除哪些資料。">
+<meta name="theme-color" content="#0F766E">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="alternate" hreflang="en" href="https://sockylee.github.io/Recorder/en/delete-account.html">
+<style>
+  :root { --teal:#0F766E; --ink:#1E2A38; --muted:#5f6b78; --line:#d7e7e4; --bg:#f8fcfb; --card:#fff; --danger:#B3261E; --on-danger:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  header { display:flex; gap:16px; align-items:center; border-bottom:3px solid var(--teal); padding-bottom:20px; margin-bottom:28px; }
+  header img { width:64px; height:64px; border-radius:15px; }
+  h1 { margin:0 0 4px; font-size:28px; color:var(--teal); }
+  .sub { color:var(--muted); font-size:15px; }
+  h2 { margin:44px 0 12px; font-size:21px; border-left:5px solid var(--teal); padding-left:12px; }
+  ul, ol { padding-left:22px; } li { margin:6px 0; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:20px 0; }
+  .btn { font:inherit; font-weight:600; border-radius:10px; padding:11px 20px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+  .btn.danger { background:var(--danger); border-color:var(--danger); color:var(--on-danger); }
+  .btn:disabled { opacity:.55; cursor:default; }
+  .btn:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline:3px solid var(--teal); outline-offset:2px; }
+  .row { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+  .account { overflow-wrap:anywhere; }
+  #gsi-button { min-height:44px; color-scheme:light; }
+  #status:not(:empty) { margin:16px 0 0; padding:12px 16px; border-left:4px solid var(--teal); background:var(--bg); }
+  #status.error { border-left-color:var(--danger); }
+  dialog { max-width:440px; width:calc(100% - 32px); border:1px solid var(--line); border-radius:14px; padding:22px 24px; background:var(--card); color:var(--ink); }
+  dialog::backdrop { background:rgba(0,0,0,.5); }
+  dialog h3 { margin:0 0 8px; font-size:19px; }
+  [hidden] { display:none !important; }
+  .cta { background:var(--teal); color:#fff; display:inline-block; padding:12px 22px; border-radius:10px; text-decoration:none; font-weight:600; }
+  a { color:var(--teal); } a.cta { color:#fff; }
+  .back { display:inline-block; margin-bottom:24px; font-size:14px; text-decoration:none; }
+  footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8f0ee; --muted:#9fb1ad; --line:#24403c; --bg:#0b1417; --card:#13201f; --teal:#2DD4BF; --danger:#F2B8B5; --on-danger:#601410; }
+    a.cta { color:#0a3f3b; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="index.html">← 隨手錄</a> · <a class="back" href="en/delete-account.html" lang="en">English</a>
+
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>刪除套裝帳號</h1>
+    <div class="sub">隨手錄、隨時記、貼心待辦 · Android · 最後更新：2026 年 12 月 30 日</div>
+  </div>
+</header>
+
+<p>本頁適用於 Shuo-Chi Li 開發的三個 Android App：<strong>隨手錄</strong>（Quick Recorder）、<strong>隨時記</strong>（Jotverse）、<strong>貼心待辦</strong>（StickyTask）。</p>
+<p>只有購買「三 App 套裝」或登入確認套裝時，才會建立這個帳號。沒有使用過套裝就沒有帳號，不需要刪除。</p>
+
+<div class="box"><strong>刪除帳號不會取消 Google Play 訂閱。</strong>請到 Google Play →「付款與訂閱」→「訂閱」取消，否則會繼續扣款。</div>
+
+<h2 id="web">在這個網頁刪除（立即生效）</h2>
+<div class="box">
+  <noscript><p>這個功能需要開啟 JavaScript。你也可以用下面的方式在 App 裡刪除，或來信要求刪除。</p></noscript>
+  <div id="step-signin" hidden>
+    <p>用購買或確認套裝時的 Google 帳號登入。登入後會先顯示說明，不會馬上刪除。</p>
+    <div id="gsi-button"></div>
+  </div>
+  <div id="step-confirm" tabindex="-1" hidden>
+    <p class="account">登入的帳號：<strong id="account-email"></strong></p>
+    <p>伺服器上的帳號與購買紀錄會被刪除。除了購買套裝的 App，其他 App 將查不到購買紀錄，由套裝解鎖的 Pro 會失效。</p>
+    <p>這不會取消 Google Play 訂閱，也不會退款。要恢復時，請先在購買套裝的 App 用同一個 Google 帳號重新登入。</p>
+    <p><a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">到 Google Play 管理訂閱</a></p>
+    <div class="row">
+      <button type="button" class="btn danger" id="delete-button">永久刪除帳號</button>
+      <button type="button" class="btn" id="switch-button">改用其他帳號</button>
+    </div>
+  </div>
+  <p id="status" role="status" aria-live="polite" tabindex="-1"></p>
+</div>
+<p class="sub">登入由 Google 處理，我們不會取得你的密碼。電子郵件只顯示在這個網頁上，不會保存；登入憑證只用來向我們的伺服器確認是你本人，關閉網頁就會消失。</p>
+
+<dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+  <h3 id="confirm-title">永久刪除套裝帳號？</h3>
+  <p id="confirm-text">刪除後立即生效，無法復原伺服器上的資料。</p>
+  <div class="row">
+    <button type="button" class="btn" id="cancel-button" autofocus>取消</button>
+    <button type="button" class="btn danger" id="confirm-button">永久刪除帳號</button>
+  </div>
+</dialog>
+
+<h2>在 App 裡刪除（立即生效）</h2>
+<ol>
+  <li>打開登入套裝的任一個 App。</li>
+  <li>隨手錄到「設定 → 隨手錄 Pro」；貼心待辦到「設定 → 訂閱」；隨時記到「設定」裡的 Pro 區塊。</li>
+  <li>按「刪除套裝帳號」，再用同一個 Google 帳號登入確認。</li>
+</ol>
+<p>已經移除 App 的話，可以重新安裝，在購買畫面按「已經在其他 App 購買套裝？」登入後再刪除。</p>
+
+<h2>無法登入時</h2>
+<p>請來信，並附上套裝的 Google Play 訂單編號（以 GPA 開頭，在 Google Play 寄給你的收據裡）。我們會在 30 天內完成並回信。請不要寄密碼或付款資料。</p>
+<p><a class="cta" href="mailto:socky.lee@gmail.com?subject=%E5%88%AA%E9%99%A4%E5%A5%97%E8%A3%9D%E5%B8%B3%E8%99%9F">來信要求刪除</a></p>
+<p>信箱：<a href="mailto:socky.lee@gmail.com">socky.lee@gmail.com</a></p>
+
+<h2>會刪除的資料</h2>
+<ul>
+  <li>帳號（Google 帳號識別碼的雜湊值）</li>
+  <li>套裝的購買紀錄（購買憑證、商品、狀態、到期日）</li>
+  <li>所有裝置的登入憑證</li>
+</ul>
+<p>刪除後，除了購買套裝的 App，其他 App 由套裝解鎖的 Pro 會失效。套裝仍有效時，先在購買套裝的 App 用同一個 Google 帳號重新登入，再到其他 App 登入，就可以恢復；重新登入會再次建立帳號。</p>
+
+<h2>不會刪除的資料</h2>
+<ul>
+  <li>App 裡的錄音、筆記、待辦與便利貼：只在你的裝置與你自己的雲端，我們沒有這些資料。請在 App 或你的雲端裡刪除。</li>
+  <li>Google Play 的訂單紀錄：由 Google 保存。</li>
+</ul>
+
+<footer>
+  <a href="support.html">支援</a> · <a href="privacy-android.html">隱私權政策（Android）</a> · <a href="terms.html">使用條款</a> · © 2026 Shuo-Chi Li
+</footer>
+
+</div>
+<script src="delete-account.js"></script>
+</body>
+</html>
