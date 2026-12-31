@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隱私權政策（Android）— 隨時記 Jotverse</title>
-<meta name="description" content="隨時記（Jotverse）Android 版的隱私權政策：沒有伺服器、不蒐集個人資料，筆記只存在你的裝置與你自己的 Google Drive，語音轉文字在裝置上完成。">
+<meta name="description" content="隨時記（Jotverse）Android 版的隱私權政策：沒有廣告與追蹤，筆記只存在你的裝置與你自己的 Google Drive，語音轉文字在裝置上完成。">
 <meta name="theme-color" content="#4F5BD5">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,21 +15,21 @@
 
 <header>
   <h1>隱私權政策</h1>
-  <div class="sub">隨時記（Jotverse）· Android 手機與平板 · 最後更新：2026 年 12 月 26 日</div>
+  <div class="sub">隨時記（Jotverse）· Android 手機與平板 · 最後更新：2026 年 12 月 31 日</div>
 </header>
 
 <p>感謝你使用「隨時記」（Jotverse，以下稱「本 App」）。本 App 由 Shuo-Chi Li（以下稱「我們」）開發與發行。本文件說明本 App 如何處理你的資料。</p>
 
 <div class="box">
-  <p class="key">簡短版本：我們沒有伺服器、沒有帳號系統，也沒有任何廣告、分析或追蹤。你的筆記只存在你的裝置；如果你開啟 Google Drive 同步，筆記會存到<strong>你自己的 Google Drive</strong> 中本 App 專用的隱藏資料夾，由你的裝置直接傳送，不經過我們，我們也無法讀取。語音轉文字在你的裝置上完成，錄音不會上傳給我們或任何語音服務。</p>
+  <p class="key">簡短版本：我們拿不到你的筆記，也沒有任何廣告、分析或追蹤。你的筆記只存在你的裝置；如果你開啟 Google Drive 同步，筆記會存到<strong>你自己的 Google Drive</strong> 中本 App 專用的隱藏資料夾，由你的裝置直接傳送，不經過我們，我們也無法讀取。語音轉文字在你的裝置上完成，錄音不會上傳給我們或任何語音服務。使用本 App 不需要帳號；只有使用「三 App 套裝」時才會登入 Google 帳號，我們的伺服器只保存確認套裝所需的資料（見第 6 節）。</p>
 </div>
 
 <h2>1. 我們不蒐集的資料</h2>
 <p>我們<strong>沒有</strong>下列任何一項：</p>
 <ul>
-  <li>自建的伺服器、會員資料庫或帳號系統</li>
+  <li>接收你的筆記、錄音或逐字稿的伺服器</li>
   <li>廣告、使用分析、當機回報或任何追蹤工具</li>
-  <li>蒐集你的姓名、電子郵件、電話、位置或任何聯絡資訊的機制</li>
+  <li>保存你的姓名、電子郵件、電話、位置或任何聯絡資訊的資料庫</li>
 </ul>
 <p>因此我們<strong>無法</strong>看到你的筆記本、圖片、手寫筆跡、錄音或逐字稿，也無法看到你的 Google Drive。</p>
 
@@ -41,8 +41,9 @@
   <tr><td>App 設定（排序、繪圖工具、轉錄語言、匯入時自動轉文字、是否已連接 Google Drive）</td><td>App 私有的偏好設定</td><td>否</td></tr>
   <tr><td>同步紀錄（上次同步時間、雲端檔案的版本號與內容副本，用來判斷哪些需要更新）</td><td>App 私有空間</td><td>否；中斷 Google Drive 連接時刪除</td></tr>
   <tr><td>Jotverse Pro 的購買狀態（方案、到期日；不含付款或個人資料）、已使用的免費轉錄次數</td><td>App 私有空間，經 <strong>Android Keystore</strong> 加密</td><td>否</td></tr>
+  <tr><td>套裝的登入資料與狀態（登入憑證、帳號代碼、電子郵件、方案與到期日、套裝的購買憑證；只有使用套裝時）</td><td>App 私有空間，經 <strong>Android Keystore</strong> 加密</td><td>登入憑證與購買憑證會傳到我們的伺服器確認套裝（見第 6 節）；電子郵件只用來在設定頁顯示</td></tr>
 </table>
-<p>上述資料<strong>不會</strong>包含在 Android 的雲端備份中（同步由 Google Drive 負責，舊備份還原回來會和同步互相覆蓋）；換手機時使用系統的「裝置對裝置轉移」會一併帶過去。解除安裝本 App 時，Android 會一併刪除上述所有本機資料。</p>
+<p>上述資料<strong>不會</strong>包含在 Android 的雲端備份中（同步由 Google Drive 負責，舊備份還原回來會和同步互相覆蓋）；換手機時使用系統的「裝置對裝置轉移」會一併帶過去，但套裝的登入資料與狀態除外，換手機後要重新登入。解除安裝本 App 時，Android 會一併刪除上述所有本機資料。</p>
 
 <h2>3. Google Drive 同步（選用）</h2>
 <ul>
@@ -75,30 +76,41 @@
   <li><strong>貼心待辦</strong>：你按「排入待辦」或把它拖到貼心待辦時，本 App 把選取的便利貼與文字（內容、顏色、所在筆記本的名稱與位置）直接交給同一台裝置上的「貼心待辦」App（同一位開發者）；之後修改已排入的便利貼，也會把新的內容交給它。貼心待辦會把待辦的狀態（已排入、已完成、已刪除）傳回來，存在筆記本裡，並隨 Google Drive 同步。你在貼心待辦修改這些待辦的標題或備註時，新的文字也會傳回來，更新那張便利貼。兩個 App 都會先確認對方的簽章，只和真正的貼心待辦交換；資料不經過網路，也不會傳送給我們。</li>
 </ul>
 
-<h2>6. App 內購買（Jotverse Pro）</h2>
+<h2>6. App 內購買（Jotverse Pro 與三 App 套裝）</h2>
 <ul>
-  <li><strong>付款由 Google 處理</strong>：購買 Jotverse Pro（月訂閱、年訂閱或一次買斷）時，付款完全在 Google Play 進行。我們<strong>不會</strong>取得你的姓名、Google 帳號、信用卡或任何付款資料。</li>
-  <li><strong>購買狀態只在裝置上驗證</strong>：本 App 使用 Google Play 結帳程式庫，在你的裝置上向 Google Play 查詢購買紀錄，判斷是否開啟 Pro 功能。購買紀錄<strong>不會傳送給我們</strong>，我們也沒有伺服器可以接收。</li>
+  <li><strong>付款由 Google 處理</strong>：購買 Jotverse Pro 或三 App 套裝（月訂閱、年訂閱或一次買斷）時，付款完全在 Google Play 進行。我們<strong>不會</strong>取得你的姓名、信用卡或任何付款資料。</li>
+  <li><strong>Jotverse Pro 的購買狀態只在裝置上驗證</strong>：本 App 使用 Google Play 結帳程式庫，在你的裝置上向 Google Play 查詢購買紀錄，判斷是否開啟 Pro 功能。Jotverse Pro 的購買紀錄<strong>不會傳送給我們</strong>。</li>
   <li><strong>離線使用</strong>：最近一次確認的購買狀態（方案與到期日）加密存放在 App 私有空間，讓你在沒有網路時仍可使用 Pro；連上網路後以 Google Play 的紀錄為準。</li>
   <li>訂閱、買斷、取消與退款由 Google 依其條款處理。方案說明見<a href="terms-android.html">使用條款</a>。Google Drive 同步是免費功能，不需要 Pro。</li>
 </ul>
 
+<h3>三 App 套裝</h3>
+<p>套裝在隨手錄、隨時記、貼心待辦任一個 App 購買，三個 App 都會解鎖 Pro。三個 App 要知道是同一個人買的，所以<strong>只有</strong>在你購買套裝，或按「已經在其他 App 購買套裝？」時，才會請你登入 Google 帳號。不使用套裝就不會登入，本 App 也不會連線到我們的伺服器。</p>
+<ul>
+  <li><strong>登入</strong>：由 Google 的登入畫面處理，我們不會取得你的密碼。登入時 Google 提供的憑證會傳到我們的伺服器，只用來確認是你本人；憑證裡的電子郵件、姓名等資料不會保存在伺服器上。套裝的登入與 Google Drive 同步的授權互不影響，可以是不同的帳號，登出套裝也不影響同步。</li>
+  <li><strong>伺服器保存的資料</strong>：你的 Google 帳號識別碼與登入憑證（都只保存 SHA-256 雜湊值，不是原始內容）、套裝的購買憑證（purchase token）、商品、狀態與到期日。<strong>不包括</strong>電子郵件、姓名、付款資料、筆記、圖片、錄音、逐字稿或任何 App 內的內容。</li>
+  <li><strong>用途</strong>：只用來確認套裝是否有效，並讓三個 App 解鎖。不用於廣告或分析，也不提供給其他人。</li>
+  <li><strong>存放位置</strong>：伺服器由 <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> 代管。套裝的購買狀態由伺服器向 Google Play 查詢。所有連線一律使用 HTTPS。</li>
+  <li><strong>登出</strong>：「設定 → Jotverse Pro → 登出套裝帳號」會刪除這台裝置上的登入憑證、帳號與電子郵件。</li>
+  <li><strong>刪除帳號</strong>：「設定 → Jotverse Pro → 刪除套裝帳號」會刪除伺服器上的帳號、購買紀錄與所有登入憑證。除了購買套裝的 App，其他 App 將查不到購買紀錄，由套裝解鎖的 Pro 會失效。這不會取消 Google Play 訂閱，也不會退款，請另外到 Google Play 取消訂閱。要恢復時，請先在購買套裝的 App 用同一個 Google 帳號重新登入。也可以<a href="../Recorder/delete-account.html">在網頁上刪除</a>。</li>
+</ul>
+
 <h2>7. 權限與網路</h2>
 <ul>
-  <li><strong>網路</strong>（<code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>）：只用於 Google Drive 同步、Google Play 購買、取得連結卡片的預覽，以及判斷是否有網路再同步。</li>
+  <li><strong>網路</strong>（<code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>）：只用於 Google Drive 同步、Google Play 購買、取得連結卡片的預覽、使用套裝時向我們的伺服器確認套裝，以及判斷是否有網路再同步。</li>
   <li><strong>通知</strong>（<code>POST_NOTIFICATIONS</code>，Android 13 以上）：顯示語音轉文字的進度。</li>
   <li><strong>前景服務</strong>（<code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_MEDIA_PROCESSING</code>、<code>FOREGROUND_SERVICE_DATA_SYNC</code>）：讓語音轉文字在你切到其他 App 時繼續進行，期間通知列顯示進度並可取消。</li>
   <li><strong>喚醒鎖定、開機完成</strong>（<code>WAKE_LOCK</code>、<code>RECEIVE_BOOT_COMPLETED</code>）：由系統元件 WorkManager 使用，讓同步與轉錄不被休眠中斷、在重新開機後繼續。</li>
   <li><strong>Google Play 結帳</strong>（<code>com.android.vending.BILLING</code>）：App 內購買。</li>
   <li>本 App <strong>不使用</strong>麥克風、相機、位置、聯絡人、相簿或儲存空間權限，也不使用廣告 ID。</li>
-  <li>本 App 使用 <strong>Google Play 服務</strong>的授權元件取得 Google Drive 的存取權，並使用 <strong>Google Play 結帳程式庫</strong>處理購買；沒有內建任何廣告、分析或當機回報 SDK。</li>
+  <li>本 App 使用 <strong>Google Play 服務</strong>的授權元件取得 Google Drive 的存取權，使用 <strong>Google Play 結帳程式庫</strong>處理購買，使用套裝時以 <strong>Android 憑證管理工具（Credential Manager）</strong>登入 Google 帳號；沒有內建任何廣告、分析或當機回報 SDK。</li>
 </ul>
 
 <h2>8. 兒童隱私</h2>
-<p>本 App 為一般用途的筆記工具，並非以兒童為對象。我們不向任何人蒐集個人資料，包含兒童。</p>
+<p>本 App 為一般用途的筆記工具，並非以兒童為對象，我們不會刻意蒐集兒童的個人資料。</p>
 
 <h2>9. 你的權利</h2>
-<p>由於我們不持有你的任何資料，你的資料完全由你掌控：可隨時在 App 內刪除筆記本與錄音、中斷 Google Drive 連接，或刪除 App 清除所有本機資料；Google Drive 上的資料可依第 3 節的方式刪除。</p>
+<p>筆記、錄音與設定完全由你掌控：可隨時在 App 內刪除筆記本與錄音、中斷 Google Drive 連接，或刪除 App 清除所有本機資料；Google Drive 上的資料可依第 3 節的方式刪除。如果你使用過套裝，可以在 App 內或<a href="../Recorder/delete-account.html">網頁上</a>刪除套裝帳號，或來信要求查詢、刪除伺服器上的資料（見第 6 節）。</p>
 
 <h2>10. 本政策的變更</h2>
 <p>若本 App 新增任何涉及資料處理的功能，我們會更新本頁並修改上方的「最後更新」日期，重大變更會在 Google Play 的版本說明中一併告知。</p>

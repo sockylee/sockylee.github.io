@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy (Android) — Jotverse</title>
-<meta name="description" content="Jotverse for Android privacy policy: no servers and no personal data collection. Your notes stay on your device and in your own Google Drive, and transcription happens on device.">
+<meta name="description" content="Jotverse for Android privacy policy: no ads and no tracking. Your notes stay on your device and in your own Google Drive, and transcription happens on device.">
 <meta name="theme-color" content="#4F5BD5">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -15,21 +15,21 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <div class="sub">Jotverse · Android phones and tablets · Last updated: December 26, 2026</div>
+  <div class="sub">Jotverse · Android phones and tablets · Last updated: December 31, 2026</div>
 </header>
 
 <p>Thank you for using Jotverse (“the App”). The App is developed and published by Shuo-Chi Li (“we”, “us”). This policy explains how the App handles your data.</p>
 
 <div class="box">
-  <p class="key">The short version: we have no servers, no account system, and no ads, analytics, or tracking of any kind. Your notes are stored only on your device. If you turn on Google Drive sync, your notes are stored in a hidden folder for the App in <strong>your own Google Drive</strong>, sent directly from your device, never through us, and we cannot read them. Transcription happens on your device, and recordings are never uploaded to us or to any speech service.</p>
+  <p class="key">The short version: we never receive your notes, and there are no ads, analytics, or tracking of any kind. Your notes are stored only on your device. If you turn on Google Drive sync, your notes are stored in a hidden folder for the App in <strong>your own Google Drive</strong>, sent directly from your device, never through us, and we cannot read them. Transcription happens on your device, and recordings are never uploaded to us or to any speech service. You don’t need an account to use the App. You sign in with Google only if you use the three-app Bundle, and our server stores only what is needed to confirm it (see section 6).</p>
 </div>
 
 <h2>1. Data we do not collect</h2>
 <p>We do <strong>not</strong> have any of the following:</p>
 <ul>
-  <li>Servers, member databases, or account systems of our own</li>
+  <li>Servers that receive your notes, recordings, or transcripts</li>
   <li>Advertising, usage analytics, crash reporting, or any tracking tools</li>
-  <li>Any mechanism that collects your name, email, phone number, location, or other contact information</li>
+  <li>A database of your name, email, phone number, location, or other contact information</li>
 </ul>
 <p>As a result, we <strong>cannot</strong> see your notebooks, images, handwriting, recordings, or transcripts, and we cannot see your Google Drive.</p>
 
@@ -41,8 +41,9 @@
   <tr><td>App settings (sort order, drawing tools, transcription language, automatic transcription on import, whether Google Drive is connected)</td><td>The App’s private preferences</td><td>No</td></tr>
   <tr><td>Sync records (last sync time, and the version numbers and copies of cloud files used to tell what needs updating)</td><td>The App’s private storage</td><td>No. Deleted when you disconnect Google Drive.</td></tr>
   <tr><td>Jotverse Pro purchase status (plan and expiration date; no payment or personal data) and free transcriptions used</td><td>The App’s private storage, encrypted with the <strong>Android Keystore</strong></td><td>No</td></tr>
+  <tr><td>Bundle sign-in details and status (session credential, account code, email address, plan and expiration date, and the Bundle’s purchase token; only if you use the Bundle)</td><td>The App’s private storage, encrypted with the <strong>Android Keystore</strong></td><td>The session credential and purchase token are sent to our server to confirm the Bundle (see section 6). Your email address is only shown to you in Settings.</td></tr>
 </table>
-<p>This data is <strong>not</strong> included in Android’s cloud backup (Google Drive sync handles that, and restoring an old backup would conflict with sync). It is included when you move to a new phone with the system’s device-to-device transfer. Uninstalling the App removes all of this local data.</p>
+<p>This data is <strong>not</strong> included in Android’s cloud backup (Google Drive sync handles that, and restoring an old backup would conflict with sync). It is included when you move to a new phone with the system’s device-to-device transfer, except for the Bundle sign-in details and status; sign in again on the new phone. Uninstalling the App removes all of this local data.</p>
 
 <h2>3. Google Drive sync (optional)</h2>
 <ul>
@@ -75,30 +76,41 @@
   <li><strong>StickyTask:</strong> when you tap “Add to Tasks” or drag it to StickyTask, the App hands the selected sticky notes and text (their content, color, and the notebook’s name and position) directly to the StickyTask app (by the same developer) on the same device. Later edits to those sticky notes are handed over too. StickyTask sends back each task’s status (added, completed, deleted), which is stored in the notebook and synced with Google Drive. If you edit the title or notes of those tasks in StickyTask, the new text is sent back too and updates the sticky note. Both apps check each other’s signature first and exchange data only with the genuine app. Nothing goes over the network or to us.</li>
 </ul>
 
-<h2>6. In-app purchases (Jotverse Pro)</h2>
+<h2>6. In-app purchases (Jotverse Pro and the three-app Bundle)</h2>
 <ul>
-  <li><strong>Payments are handled by Google.</strong> When you buy Jotverse Pro (a monthly or yearly subscription, or Lifetime), payment takes place entirely in Google Play. We <strong>never</strong> receive your name, Google Account, card, or any payment details.</li>
-  <li><strong>Purchases are verified on your device.</strong> The App uses the Google Play Billing Library to check your purchase records with Google Play on your device. Purchase records are <strong>not sent to us</strong>, and we have no server to receive them.</li>
+  <li><strong>Payments are handled by Google.</strong> When you buy Jotverse Pro or the three-app Bundle (a monthly or yearly subscription, or Lifetime), payment takes place entirely in Google Play. We <strong>never</strong> receive your name, card, or any payment details.</li>
+  <li><strong>Jotverse Pro purchases are verified on your device.</strong> The App uses the Google Play Billing Library to check your purchase records with Google Play on your device. Jotverse Pro purchase records are <strong>not sent to us</strong>.</li>
   <li><strong>Offline use:</strong> the most recently confirmed purchase status (plan and expiration date) is stored encrypted in the App’s private storage so Pro keeps working offline. Once online, Google Play’s records take precedence.</li>
   <li>Subscriptions, Lifetime purchases, cancellations, and refunds are handled by Google under its terms. See the <a href="terms-android.html">Terms of Use</a> for plan details. Google Drive sync is free and does not require Pro.</li>
 </ul>
 
+<h3>The three-app Bundle</h3>
+<p>Buy the Bundle in Quick Recorder, Jotverse, or StickyTask and Pro is unlocked in all three. The apps need to know that the same person bought it, so you are asked to sign in with Google <strong>only</strong> when you buy the Bundle or tap “Already bought the Bundle in another app?”. If you don’t use the Bundle, you never sign in and the App never connects to our server.</p>
+<ul>
+  <li><strong>Signing in:</strong> Google’s sign-in screen handles it, and we never receive your password. The credential Google provides is sent to our server only to confirm that it is you; the email address, name, and other details in it are not stored on the server. Signing in for the Bundle is separate from Google Drive sync: you can use different accounts, and signing out of the Bundle does not affect sync.</li>
+  <li><strong>What the server stores:</strong> your Google account identifier and session credential (both only as SHA-256 hashes, not the original values), and the Bundle’s purchase token, product, status, and expiration date. It does <strong>not</strong> store your email, name, payment details, notes, images, recordings, transcripts, or anything else in the App.</li>
+  <li><strong>What it is used for:</strong> only to confirm that the Bundle is active and unlock the three apps. It is not used for ads or analytics and is not given to anyone else.</li>
+  <li><strong>Where:</strong> the server is hosted by <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> and checks the Bundle’s purchase status with Google Play. Every connection uses HTTPS.</li>
+  <li><strong>Signing out:</strong> Settings → Jotverse Pro → “Sign out of Bundle account” deletes the session credential, account, and email address from this device.</li>
+  <li><strong>Deleting your account:</strong> Settings → Jotverse Pro → “Delete Bundle account” deletes your account, purchase records, and all session credentials from the server. Except for the app where you bought the Bundle, the other apps will no longer find your purchase, and Pro unlocked by the Bundle will stop working there. It doesn’t cancel your Google Play subscription or give you a refund; cancel the subscription separately in Google Play. To restore the Bundle, first sign in with the same Google account in the app where you bought it. You can also <a href="../../Recorder/en/delete-account.html">delete it on the web</a>.</li>
+</ul>
+
 <h2>7. Permissions and network</h2>
 <ul>
-  <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): used only for Google Drive sync, Google Play purchases, fetching link previews, and checking for a connection before syncing.</li>
+  <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): used only for Google Drive sync, Google Play purchases, fetching link previews, confirming the Bundle with our server if you use it, and checking for a connection before syncing.</li>
   <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>, Android 13 and later): show transcription progress.</li>
   <li><strong>Foreground service</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PROCESSING</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>): keep transcription running when you switch to another app, with a progress notification you can cancel from.</li>
   <li><strong>Wake lock and boot completed</strong> (<code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>): used by the system component WorkManager so sync and transcription are not interrupted by sleep and resume after a restart.</li>
   <li><strong>Google Play Billing</strong> (<code>com.android.vending.BILLING</code>): in-app purchases.</li>
   <li>The App <strong>does not use</strong> the microphone, camera, location, contacts, photo library, or storage permissions, and does not use the advertising ID.</li>
-  <li>The App uses the <strong>Google Play services</strong> authorization component to access Google Drive and the <strong>Google Play Billing Library</strong> for purchases. It includes no advertising, analytics, or crash-reporting SDKs.</li>
+  <li>The App uses the <strong>Google Play services</strong> authorization component to access Google Drive, the <strong>Google Play Billing Library</strong> for purchases, and Android’s <strong>Credential Manager</strong> to sign in with Google if you use the Bundle. It includes no advertising, analytics, or crash-reporting SDKs.</li>
 </ul>
 
 <h2>8. Children’s privacy</h2>
-<p>The App is a general-purpose note-taking tool and is not directed at children. We do not collect personal data from anyone, including children.</p>
+<p>The App is a general-purpose note-taking tool and is not directed at children. We do not knowingly collect personal data from children.</p>
 
 <h2>9. Your rights</h2>
-<p>Because we hold none of your data, you stay in full control: delete notebooks and recordings in the App, disconnect Google Drive, or delete the App to remove all local data at any time. Data in Google Drive can be deleted as described in section 3.</p>
+<p>You stay in full control of your notes, recordings, and settings: delete notebooks and recordings in the App, disconnect Google Drive, or delete the App to remove all local data at any time. Data in Google Drive can be deleted as described in section 3. If you have used the Bundle, you can delete your Bundle account in the App or <a href="../../Recorder/en/delete-account.html">on the web</a>, or email us to ask about or delete the data on our server (see section 6).</p>
 
 <h2>10. Changes to this policy</h2>
 <p>If the App adds any feature that processes data, we will update this page and the “Last updated” date above. Significant changes will also be noted in the Google Play release notes.</p>
